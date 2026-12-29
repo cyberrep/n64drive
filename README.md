@@ -46,7 +46,7 @@ The menu finds out which cartridge it is running on and **only shows what that c
 | 💾 **Saves** | A manager for game saves and the Controller Pak, with the earlier version kept. |
 | ⭐ **Favorites, Recent and Statistics** | A most-played ranking and a play counter. |
 | 🔎 **Filter and sorting** | Filter by genre and country; sort by name, year, genre, publisher or most played. |
-| 🎬 **Video previews with sound** | In the list, on the game page and full screen. The videos are yours: the page converts them. |
+| 🎬 **Video previews with sound** | In the list, on the game page and full screen. The videos are yours: the [PC converter](docs/MANUAL.md) converts them. |
 | 🎵 **Sound** | Sound effects, 10 background tracks, your own music and a volume bar. |
 | ⏰ **Date and time** | On cartridges with a clock. Without one, nothing is shown. |
 | 📚 **Large cards** | Tested with 20 thousand games with the Expansion Pak; about 15 thousand without it. |
@@ -344,7 +344,7 @@ Click a section to open it. Everything is saved to the card automatically (`.n64
 
 ## 🎬 Media: covers, screenshots, video and music
 
-The [page](https://cyberrep.github.io/n64drive/) gets the **covers**, **screenshots** and **details** of your games from [Libretro](https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64) and writes them in the menu's format. **This repository does not store covers or screenshots.** The **descriptions**, in English, Portuguese and Spanish, come from the [`gamelist/`](gamelist) folder. Videos and other music are your own: the page or the [PC converter](docs/MANUAL.md) converts them.
+The [page](https://cyberrep.github.io/n64drive/) gets the **covers**, **screenshots** and **details** of your games from [Libretro](https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64) and writes them in the menu's format. **This repository does not store covers or screenshots.** The **descriptions**, in English, Portuguese and Spanish, come from the [`gamelist/`](gamelist) folder. Other music is your own, and the page converts it. Videos are your own too, and the [PC converter](docs/MANUAL.md) converts them.
 
 | Folder | Format | Size |
 |---|---|---|

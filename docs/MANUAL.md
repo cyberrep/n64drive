@@ -2,7 +2,7 @@
 
 [← Back to the start](../README.md) · **English** · [Português](MANUAL.pt.md) · [Español](MANUAL.es.md)
 
-> 🌐 **Most people don't need this converter.** The [web page](https://cyberrep.github.io/n64drive/) sets up the card in the browser with nothing to install: see the **[page manual](SITE.md)**. Use the converter if you have many images or videos of your own, or videos in `.avi` and other formats the browser can't open.
+> 🌐 **Most people don't need this converter.** The [web page](https://cyberrep.github.io/n64drive/) sets up the card in the browser with nothing to install: see the **[page manual](SITE.md)**. Use the converter for your own videos, which the page doesn't convert, or if you have many images.
 
 It converts **your own** covers, screenshots, videos and music to the menu's format and writes them to the card. It only does what is missing or has changed. **It doesn't download anything, copy the menu or touch your games.**
 

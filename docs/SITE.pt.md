@@ -6,7 +6,7 @@
 
 👉 **[https://cyberrep.github.io/n64drive/](https://cyberrep.github.io/n64drive/)**
 
-> Tem muitas imagens ou vídeos seus para converter? Aí é melhor o [conversor de PC](MANUAL.pt.md).
+> Tem vídeos ou muitas imagens suas para converter? Aí é melhor o [conversor de PC](MANUAL.pt.md).
 
 ---
 
@@ -14,7 +14,7 @@
 
 - Um **computador** (Windows, Mac ou Linux). Celular e tablet não servem.
 - **Chrome, Edge, Brave, Opera ou Vivaldi**. No Firefox e no Safari a página abre, mas só mostra a demonstração: esses navegadores não deixam gravar no cartão.
-- O seu **cartão SD**, com os jogos de N64 já dentro (`.z64`, `.v64` ou `.n64`).
+- O seu **cartão SD**, com os jogos de N64 já dentro (`.z64`, `.v64` ou `.n64`). Um cartão novo, sem jogos, também serve: grave o menu e ponha os jogos depois.
 - Internet. O menu e as descrições vêm deste repositório; as capas, as telas e os dados vêm do Libretro.
 
 **Jogos, BIOS e emuladores não são fornecidos.**
@@ -88,9 +88,7 @@ Se o navegador não conseguir renomear, a página oferece um arquivo `.bat` para
 
 <p align="center"><img src="../github/site-3-midias.png" width="640" alt="Mídias"></p>
 
-**Suas próprias mídias.** Em **Suas mídias**, escolha uma pasta do computador com subpastas `covers` (caixas), `carts` (fotos do cartucho), `screenshots` (telas) e `videos` (`.mp4` ou `.webm`). Os arquivos têm o nome do jogo e valem mais que os do Libretro. Em **Música**, escolha as suas músicas de fundo (`.mp3`, `.ogg`, `.wav`, `.flac` ou `.m4a`): o menu usa até 30, e cada minuto ocupa 2 MB.
-
-> Para os vídeos aparecerem no menu, escolha **Vídeo** em *Opções → Aparência → MÍDIAS*.
+**Suas próprias mídias.** Em **Suas mídias**, escolha uma pasta do computador com subpastas `covers` (caixas), `carts` (fotos do cartucho) e `screenshots` (telas). Os arquivos têm o nome do jogo e valem mais que os do Libretro. Em **Música**, escolha as suas músicas de fundo (`.mp3`, `.ogg`, `.wav`, `.flac` ou `.m4a`): o menu usa até 30, e cada minuto ocupa 2 MB.
 
 ### 5. Opções — ajustar o menu
 
@@ -127,14 +125,26 @@ Ao trocar o menu, a página guarda o anterior ao lado do novo: o do fabricante c
 
 ---
 
+## 🆕 Cartão novo ou vazio
+
+1. Escolha o seu cartucho com atenção: sem o menu antigo no cartão, a página não tem como saber o modelo.
+2. Escolha **Trocar o menu**. Sem outro menu no cartão, não há por onde abrir o `n64drive.z64` como uma ROM.
+3. Ao gravar, a página avisa que o menu não foi encontrado. Confira o cartucho e clique em **Copiar mesmo assim**: ela cria a pasta e põe o menu com o nome certo.
+
+<p align="center"><img src="../github/site-7-cartao-novo.png" width="640" alt="O aviso de cartão novo"></p>
+
+Nesse caso não há cópia do menu antigo. Para usar o menu original um dia, copie para o cartão os arquivos do fabricante. No **EverDrive 64 PRO**, o menu original fica no próprio cartucho: basta apagar `ed64/menu.n64`.
+
+---
+
 ## ❓ Problemas comuns
 
 | O que acontece | O que fazer |
 |---|---|
 | "Este navegador não consegue gravar no seu cartão." | Use Chrome, Edge, Brave, Opera ou Vivaldi num computador. |
 | O navegador não deixa escolher a unidade | Escolha a unidade do cartão, não uma pasta do sistema (Área de Trabalho, Documentos, Downloads). |
-| "Nenhum jogo (.z64, .v64 ou .n64) nesta pasta." | Você escolheu a pasta errada, ou os jogos estão em `.zip`: extraia antes. |
-| "Não achei neste cartão o menu do…" | Confira se o cartucho escolhido é o certo. |
+| "Nenhum jogo (.z64, .v64 ou .n64) nesta pasta." | Você escolheu a pasta errada, ou os jogos estão em `.zip`: extraia antes. Num cartão novo, é normal. |
+| "Não achei neste cartão o menu do…" | Num cartão novo ou recém-formatado, é normal: veja [Cartão novo ou vazio](#-cartão-novo-ou-vazio). Senão, confira se o cartucho escolhido é o certo. |
 | Muitos jogos sem capa | Os nomes não batem com a lista oficial: use **Renomear**. |
 | A página avisa que não conseguiu acessar o repositório | Ela ainda grava capas, telas e dados, mas não o menu, as músicas e as trapaças. Tente de novo mais tarde. |
 | "Não consegui falar com o libretro." | Confira a internet e abra a página de novo. |
@@ -147,4 +157,4 @@ Ao trocar o menu, a página guarda o anterior ao lado do novo: o do fabricante c
 
 - Funcionar no Firefox, no Safari ou no celular.
 - Baixar jogos ou vídeos.
-- Abrir vídeos em `.avi` e outros formatos que o navegador não lê. Para isso existe o **[conversor de PC](MANUAL.pt.md)**.
+- Converter vídeos ou copiar para o cartão. Para isso existe o **[conversor de PC](MANUAL.pt.md)**.

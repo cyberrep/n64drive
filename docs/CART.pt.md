@@ -38,7 +38,7 @@ Só faça isto se o passo 2 funcionou.
 | **EverDrive 64 PRO** | `ed64/menu.n64` |
 | **SummerCart64** | `sc64menu.n64`, na raiz |
 
-Só quer esse arquivo? Está em [`boot/menus/`](../boot/menus), numa pasta por cartucho. É sempre o mesmo menu, só com o nome que cada cartucho procura. Se o seu cartão não tem essa pasta, pare: o cartucho pode ser outro.
+Só quer esse arquivo? Está em [`boot/menus/`](../boot/menus), numa pasta por cartucho. É sempre o mesmo menu, só com o nome que cada cartucho procura. Se o seu cartão não tem essa pasta, confira o modelo do cartucho. Num cartão novo é normal: a pasta vem junto.
 
 **Para voltar ao menu original:** apague o arquivo novo e devolva o nome do antigo.
 

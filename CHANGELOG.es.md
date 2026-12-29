@@ -71,9 +71,10 @@ Del 24 al 25 de diciembre de 2026.
 ### 1.0
 - **El menú viene de este repositorio**: la página descarga siempre la versión actual y comprueba el archivo antes de grabar.
 - **Elección del cartucho** y de la forma de instalar: abrir como un juego o cambiar el menú, siempre con copia del menú antiguo.
+- **Tarjeta nueva o vacía**: la página crea la carpeta del menú y graba con el nombre correcto.
 - **Portadas, capturas y datos** de los juegos tomados de Libretro, y **descripciones** en español, inglés y portugués.
 - **Músicas y trucos** copiados a la tarjeta.
 - **Renombrar los juegos** con su nombre oficial, llevando también partidas, trucos, parches, favoritos e imágenes.
-- **Tus propios medios**: imágenes, vídeos y músicas de tu ordenador, convertidos al momento.
+- **Tus propios medios**: imágenes y músicas de tu ordenador, convertidas al momento.
 - **Opciones del menú** con vista previa, en 6 idiomas.
 - **Conversor de PC** para quien tiene muchas imágenes o vídeos.

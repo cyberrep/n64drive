@@ -71,9 +71,10 @@ De 24 a 25 de dezembro de 2026.
 ### 1.0
 - **O menu vem deste repositório**: a página baixa sempre a versão atual e confere o arquivo antes de gravar.
 - **Escolha do cartucho** e do jeito de instalar: abrir como um jogo ou trocar o menu, sempre com cópia do menu antigo.
+- **Cartão novo ou vazio**: a página cria a pasta do menu e grava com o nome certo.
 - **Capas, telas e dados** dos jogos buscados no Libretro, e **descrições** em português, inglês e espanhol.
 - **Músicas e trapaças** copiadas para o cartão.
 - **Renomear os jogos** para o nome oficial, levando junto saves, trapaças, correções, favoritos e imagens.
-- **As suas mídias**: imagens, vídeos e músicas do seu computador, convertidos na hora.
+- **As suas mídias**: imagens e músicas do seu computador, convertidas na hora.
 - **Opções do menu** com prévia, em 6 idiomas.
 - **Conversor de PC** para quem tem muitas imagens ou vídeos.

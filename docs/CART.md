@@ -38,7 +38,7 @@ Only do this if step 2 worked.
 | **EverDrive 64 PRO** | `ed64/menu.n64` |
 | **SummerCart64** | `sc64menu.n64`, in the root |
 
-Just want that file? It is in [`boot/menus/`](../boot/menus), one folder per cartridge. It is always the same menu, only with the name each cartridge looks for. If your card does not have that folder, stop: you may have a different cartridge.
+Just want that file? It is in [`boot/menus/`](../boot/menus), one folder per cartridge. It is always the same menu, only with the name each cartridge looks for. If your card does not have that folder, check which cartridge you have. On a new card this is normal: the folder comes with the file.
 
 **To go back to the original menu:** delete the new file and give the old one its name back.
 

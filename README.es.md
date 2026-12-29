@@ -46,7 +46,7 @@ El menú descubre solo qué cartucho es y **solo muestra lo que ese cartucho tie
 | 💾 **Partidas** | Gestor de partidas y del Controller Pak, con la versión anterior guardada. |
 | ⭐ **Favoritos, Recientes y Estadísticas** | Ranking de los más jugados y contador de partidas. |
 | 🔎 **Filtro y orden** | Filtra por género y país; ordena por nombre, año, género, productora o más jugados. |
-| 🎬 **Vista previa en vídeo, con sonido** | En la lista, en la ficha y a pantalla completa. Los vídeos son tuyos: la página los convierte. |
+| 🎬 **Vista previa en vídeo, con sonido** | En la lista, en la ficha y a pantalla completa. Los vídeos son tuyos: los convierte el [conversor de PC](docs/MANUAL.es.md). |
 | 🎵 **Sonido** | Efectos de sonido, 10 músicas de fondo, tus propias músicas y volumen en barra. |
 | ⏰ **Fecha y hora** | En los cartuchos con reloj. Sin reloj, no aparece nada. |
 | 📚 **Tarjetas grandes** | Probado con 20 mil juegos con Expansion Pak; cerca de 15 mil sin él. |
@@ -344,7 +344,7 @@ Haz clic en cada sección para abrirla. Todo se guarda solo en la tarjeta (`.n64
 
 ## 🎬 Medios: portadas, capturas, vídeo y música
 
-La [página](https://cyberrep.github.io/n64drive/) busca las **portadas**, las **capturas** y los **datos** de tus juegos en [Libretro](https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64) y los graba en el formato del menú. **Este repositorio no guarda portadas ni capturas.** Las **descripciones**, en español, inglés y portugués, vienen de la carpeta [`gamelist/`](gamelist). Los vídeos y las demás músicas son tuyos: los convierte la página o el [conversor de PC](docs/MANUAL.es.md).
+La [página](https://cyberrep.github.io/n64drive/) busca las **portadas**, las **capturas** y los **datos** de tus juegos en [Libretro](https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64) y los graba en el formato del menú. **Este repositorio no guarda portadas ni capturas.** Las **descripciones**, en español, inglés y portugués, vienen de la carpeta [`gamelist/`](gamelist). Las demás músicas son tuyas y las convierte la página. Los vídeos también son tuyos, y los convierte el [conversor de PC](docs/MANUAL.es.md).
 
 | Carpeta | Formato | Tamaño |
 |---|---|---|

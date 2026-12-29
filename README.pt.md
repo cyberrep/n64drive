@@ -46,7 +46,7 @@ O menu descobre sozinho qual é o cartucho e **só mostra o que ele tem**.
 | 💾 **Saves** | Gerenciador de saves e do Controller Pak, com a versão anterior guardada. |
 | ⭐ **Favoritos, Recentes e Estatísticas** | Ranking dos mais jogados e contador de partidas. |
 | 🔎 **Filtro e ordenação** | Filtra por gênero e país; ordena por nome, ano, gênero, produtora ou mais jogados. |
-| 🎬 **Prévia em vídeo, com som** | Na lista, na ficha e em tela cheia. Os vídeos são seus: a página converte. |
+| 🎬 **Prévia em vídeo, com som** | Na lista, na ficha e em tela cheia. Os vídeos são seus: o [conversor de PC](docs/MANUAL.pt.md) converte. |
 | 🎵 **Som** | Efeitos sonoros, 10 músicas de fundo, as suas próprias músicas e volume em barra. |
 | ⏰ **Data e hora** | Nos cartuchos com relógio. Sem relógio, nada aparece. |
 | 📚 **Cartões grandes** | Testado com 20 mil jogos com Expansion Pak; cerca de 15 mil sem ele. |
@@ -342,7 +342,7 @@ Clique em cada seção para abrir. Tudo é gravado sozinho no cartão (`.n64/con
 
 ## 🎬 Mídias: capas, telas, vídeo e música
 
-A [página](https://cyberrep.github.io/n64drive/) busca as **capas**, as **telas** e os **dados** dos seus jogos no [Libretro](https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64) e grava no formato do menu. **Este repositório não guarda capas nem telas.** As **descrições**, em português, inglês e espanhol, vêm da pasta [`gamelist/`](gamelist). Vídeos e outras músicas são seus: a página ou o [conversor de PC](docs/MANUAL.pt.md) convertem.
+A [página](https://cyberrep.github.io/n64drive/) busca as **capas**, as **telas** e os **dados** dos seus jogos no [Libretro](https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64) e grava no formato do menu. **Este repositório não guarda capas nem telas.** As **descrições**, em português, inglês e espanhol, vêm da pasta [`gamelist/`](gamelist). Outras músicas são suas: a página converte. Vídeos também são seus, e quem converte é o [conversor de PC](docs/MANUAL.pt.md).
 
 | Pasta | Formato | Tamanho |
 |---|---|---|

@@ -6,7 +6,7 @@
 
 👉 **[https://cyberrep.github.io/n64drive/](https://cyberrep.github.io/n64drive/)**
 
-> Do you have many images or videos of your own to convert? The [PC converter](MANUAL.md) is a better fit.
+> Do you have videos or many images of your own to convert? The [PC converter](MANUAL.md) is a better fit.
 
 ---
 
@@ -14,7 +14,7 @@
 
 - A **computer** (Windows, Mac or Linux). Phones and tablets won't work.
 - **Chrome, Edge, Brave, Opera or Vivaldi**. The page opens in Firefox and Safari, but only shows the demo: those browsers don't allow writing to the card.
-- Your **SD card**, with your N64 games already on it (`.z64`, `.v64` or `.n64`).
+- Your **SD card**, with your N64 games already on it (`.z64`, `.v64` or `.n64`). A new card with no games works too: write the menu and add the games later.
 - Internet. The menu and the descriptions come from this repository; covers, screenshots and details come from Libretro.
 
 **Games, BIOS files and emulators are not provided.**
@@ -88,9 +88,7 @@ If the browser cannot rename, the page offers a `.bat` file for Windows: put it 
 
 <p align="center"><img src="../github/site-3-midias.png" width="640" alt="Media"></p>
 
-**Your own media.** Under **Your media**, choose a folder on your computer with the subfolders `covers` (boxes), `carts` (cartridge photos), `screenshots` and `videos` (`.mp4` or `.webm`). The files are named after the game and come before Libretro's. Under **Music**, choose your own background tracks (`.mp3`, `.ogg`, `.wav`, `.flac` or `.m4a`): the menu uses up to 30, and each minute takes 2 MB.
-
-> For videos to show in the menu, choose **Video** in *Options → Appearance → MEDIA*.
+**Your own media.** Under **Your media**, choose a folder on your computer with the subfolders `covers` (boxes), `carts` (cartridge photos) and `screenshots`. The files are named after the game and come before Libretro's. Under **Music**, choose your own background tracks (`.mp3`, `.ogg`, `.wav`, `.flac` or `.m4a`): the menu uses up to 30, and each minute takes 2 MB.
 
 ### 5. Options — set up the menu
 
@@ -127,14 +125,26 @@ When it replaces the menu, the page keeps the previous one next to the new one: 
 
 ---
 
+## 🆕 New or empty card
+
+1. Choose your cartridge carefully: without the old menu on the card, the page cannot tell which model you have.
+2. Choose **Replace the menu**. With no other menu on the card, there is nothing to open `n64drive.z64` from as a ROM.
+3. When writing, the page warns you that the menu was not found. Check the cartridge and click **Copy anyway**: it creates the folder and puts the menu there with the right name.
+
+<p align="center"><img src="../github/site-7-cartao-novo.png" width="640" alt="The new card warning"></p>
+
+In this case there is no copy of the old menu. To use the original menu some day, copy the manufacturer's files to the card. On the **EverDrive 64 PRO**, the original menu is in the cartridge itself: just delete `ed64/menu.n64`.
+
+---
+
 ## ❓ Common problems
 
 | What happens | What to do |
 |---|---|
 | "This browser cannot write to your card." | Use Chrome, Edge, Brave, Opera or Vivaldi on a computer. |
 | The browser won't let you choose the drive | Choose the card's drive, not a system folder (Desktop, Documents, Downloads). |
-| "No games (.z64, .v64 or .n64) in this folder." | You chose the wrong folder, or the games are in `.zip` files: extract them first. |
-| "This card does not have the … menu" | Check that you chose the right cartridge. |
+| "No games (.z64, .v64 or .n64) in this folder." | You chose the wrong folder, or the games are in `.zip` files: extract them first. On a new card this is normal. |
+| "This card does not have the … menu" | This is normal on a new or freshly formatted card: see [New or empty card](#-new-or-empty-card). Otherwise, check that you chose the right cartridge. |
 | Many games without a cover | The names don't match the official list: use **Rename**. |
 | The page says it could not reach the repository | It still writes covers, screenshots and details, but not the menu, music and cheats. Try again later. |
 | "Could not reach libretro." | Check your connection and open the page again. |
@@ -147,4 +157,4 @@ When it replaces the menu, the page keeps the previous one next to the new one: 
 
 - Work in Firefox, Safari or on a phone.
 - Download games or videos.
-- Open `.avi` videos and other formats the browser can't read. The **[PC converter](MANUAL.md)** does that.
+- Convert videos or copy them to the card. The **[PC converter](MANUAL.md)** does that.

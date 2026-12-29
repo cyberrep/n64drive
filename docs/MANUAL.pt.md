@@ -2,7 +2,7 @@
 
 [← Voltar ao início](../README.pt.md) · [English](MANUAL.md) · **Português** · [Español](MANUAL.es.md)
 
-> 🌐 **A maioria das pessoas não precisa deste conversor.** A [página web](https://cyberrep.github.io/n64drive/) prepara o cartão pelo navegador, sem instalar nada: veja o **[manual da página](SITE.pt.md)**. Use o conversor se você tem muitas imagens ou vídeos seus, ou vídeos em `.avi` e outros formatos que o navegador não abre.
+> 🌐 **A maioria das pessoas não precisa deste conversor.** A [página web](https://cyberrep.github.io/n64drive/) prepara o cartão pelo navegador, sem instalar nada: veja o **[manual da página](SITE.pt.md)**. Use o conversor para os seus vídeos, que a página não converte, ou se você tem muitas imagens.
 
 Ele converte para o formato do menu as **suas** capas, telas, vídeos e músicas e grava no cartão. Só faz o que falta e o que mudou. **Não baixa nada, não copia o menu e não mexe nos seus jogos.**
 

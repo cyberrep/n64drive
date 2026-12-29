@@ -6,7 +6,7 @@
 
 👉 **[https://cyberrep.github.io/n64drive/](https://cyberrep.github.io/n64drive/)**
 
-> ¿Tienes muchas imágenes o vídeos tuyos para convertir? Entonces es mejor el [conversor de PC](MANUAL.es.md).
+> ¿Tienes vídeos o muchas imágenes tuyas para convertir? Entonces es mejor el [conversor de PC](MANUAL.es.md).
 
 ---
 
@@ -14,7 +14,7 @@
 
 - Un **ordenador** (Windows, Mac o Linux). El móvil y la tableta no sirven.
 - **Chrome, Edge, Brave, Opera o Vivaldi**. En Firefox y Safari la página se abre, pero solo muestra la demostración: esos navegadores no dejan grabar en la tarjeta.
-- Tu **tarjeta SD**, con los juegos de N64 ya dentro (`.z64`, `.v64` o `.n64`).
+- Tu **tarjeta SD**, con los juegos de N64 ya dentro (`.z64`, `.v64` o `.n64`). Una tarjeta nueva, sin juegos, también sirve: graba el menú y pon los juegos después.
 - Internet. El menú y las descripciones vienen de este repositorio; las portadas, las capturas y los datos vienen de Libretro.
 
 **No se proporcionan juegos, BIOS ni emuladores.**
@@ -88,9 +88,7 @@ Si el navegador no puede renombrar, la página ofrece un archivo `.bat` para Win
 
 <p align="center"><img src="../github/site-3-midias.png" width="640" alt="Medios"></p>
 
-**Tus propios medios.** En **Tus medios**, elige una carpeta del ordenador con las subcarpetas `covers` (cajas), `carts` (fotos del cartucho), `screenshots` (capturas) y `videos` (`.mp4` o `.webm`). Los archivos llevan el nombre del juego y valen más que los de Libretro. En **Música**, elige tus músicas de fondo (`.mp3`, `.ogg`, `.wav`, `.flac` o `.m4a`): el menú usa hasta 30, y cada minuto ocupa 2 MB.
-
-> Para que los vídeos aparezcan en el menú, elige **Vídeo** en *Opciones → Apariencia → MEDIOS*.
+**Tus propios medios.** En **Tus medios**, elige una carpeta del ordenador con las subcarpetas `covers` (cajas), `carts` (fotos del cartucho) y `screenshots` (capturas). Los archivos llevan el nombre del juego y valen más que los de Libretro. En **Música**, elige tus músicas de fondo (`.mp3`, `.ogg`, `.wav`, `.flac` o `.m4a`): el menú usa hasta 30, y cada minuto ocupa 2 MB.
 
 ### 5. Opciones — ajustar el menú
 
@@ -127,14 +125,26 @@ Al cambiar el menú, la página guarda el anterior junto al nuevo: el del fabric
 
 ---
 
+## 🆕 Tarjeta nueva o vacía
+
+1. Elige tu cartucho con atención: sin el menú antiguo en la tarjeta, la página no puede saber el modelo.
+2. Elige **Cambiar el menú**. Sin otro menú en la tarjeta, no hay desde dónde abrir `n64drive.z64` como una ROM.
+3. Al grabar, la página avisa de que no encontró el menú. Comprueba el cartucho y pulsa **Copiar de todos modos**: crea la carpeta y pone el menú con el nombre correcto.
+
+<p align="center"><img src="../github/site-7-cartao-novo.png" width="640" alt="El aviso de tarjeta nueva"></p>
+
+En ese caso no hay copia del menú antiguo. Para usar algún día el menú original, copia a la tarjeta los archivos del fabricante. En el **EverDrive 64 PRO**, el menú original está en el propio cartucho: basta con borrar `ed64/menu.n64`.
+
+---
+
 ## ❓ Problemas comunes
 
 | Qué pasa | Qué hacer |
 |---|---|
 | "Este navegador no puede grabar en tu tarjeta." | Usa Chrome, Edge, Brave, Opera o Vivaldi en un ordenador. |
 | El navegador no deja elegir la unidad | Elige la unidad de la tarjeta, no una carpeta del sistema (Escritorio, Documentos, Descargas). |
-| "Ningún juego (.z64, .v64 o .n64) en esta carpeta." | Elegiste la carpeta equivocada, o los juegos están en `.zip`: extráelos antes. |
-| "No encontré en esta tarjeta el menú del…" | Comprueba que el cartucho elegido sea el correcto. |
+| "Ningún juego (.z64, .v64 o .n64) en esta carpeta." | Elegiste la carpeta equivocada, o los juegos están en `.zip`: extráelos antes. En una tarjeta nueva es normal. |
+| "No encontré en esta tarjeta el menú del…" | En una tarjeta nueva o recién formateada es normal: mira [Tarjeta nueva o vacía](#-tarjeta-nueva-o-vacía). Si no, comprueba que el cartucho elegido sea el correcto. |
 | Muchos juegos sin portada | Los nombres no coinciden con la lista oficial: usa **Renombrar**. |
 | La página avisa de que no pudo acceder al repositorio | Aún graba portadas, capturas y datos, pero no el menú, las músicas ni los trucos. Inténtalo más tarde. |
 | "No pude conectar con libretro." | Revisa internet y abre la página de nuevo. |
@@ -147,4 +157,4 @@ Al cambiar el menú, la página guarda el anterior junto al nuevo: el del fabric
 
 - Funcionar en Firefox, en Safari o en el móvil.
 - Descargar juegos o vídeos.
-- Abrir vídeos en `.avi` y otros formatos que el navegador no lee. Para eso existe el **[conversor de PC](MANUAL.es.md)**.
+- Convertir vídeos o copiarlos a la tarjeta. Para eso existe el **[conversor de PC](MANUAL.es.md)**.
