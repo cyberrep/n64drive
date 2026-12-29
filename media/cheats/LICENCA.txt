@@ -1,0 +1,30 @@
+TRAPAÇAS DO N64DRIVE (cheats.pak)
+
+Este arquivo reúne as trapaças de Nintendo 64 da coleção libretro-database,
+feita pela equipe do Libretro/RetroArch e por seus colaboradores.
+
+Coleção:  https://github.com/libretro/libretro-database
+          pasta cht/Nintendo - Nintendo 64
+          versão 75b018f679a938334ef4e3c4981e53ecfa6341fc (23/12/2026)
+Licença:  Creative Commons Attribution-ShareAlike 4.0 International
+          https://creativecommons.org/licenses/by-sa/4.0/
+
+O que foi modificado: os arquivos foram reunidos num só, organizados pelo
+código e pela revisão de cada cartucho. De cada jogo ficou uma lista curta, até
+100, com alguns nomes ajustados. Saíram as trapaças que o menu não aceita, as
+repetidas, as de nome sem sentido sozinho e as que estragam o save. Os códigos
+do botão do aparelho original (tipo 88) também saíram.
+
+O cheats.pak continua sob a mesma licença: quem o repassar deve manter este
+aviso. A licença vale só para o cheats.pak, e não para o menu nem para o resto
+do cartão. O Libretro não participa do N64DRIVE nem o endossa.
+
+----------------------------------------------------------------------------
+N64DRIVE CHEATS (cheats.pak)
+
+Nintendo 64 cheats from libretro-database (link and version above), by the
+Libretro/RetroArch team and contributors, licensed under CC BY-SA 4.0.
+Changes: merged into one file, indexed by cartridge code and revision;
+a short list per game (up to 100); unsupported, duplicate, unclear and harmful
+cheats removed; some names adjusted; device button codes dropped. cheats.pak
+stays under the same license. Libretro does not endorse N64DRIVE.

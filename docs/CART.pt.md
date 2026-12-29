@@ -1,0 +1,82 @@
+# 🔌 Instalar em cada cartucho — Manual
+
+[← Voltar ao início](../README.pt.md) · [English](CART.md) · **Português** · [Español](CART.es.md)
+
+A [página](https://cyberrep.github.io/n64drive/) faz tudo isto por você: veja o [manual da página](SITE.pt.md). Este texto é para quem prefere fazer à mão, com o zip do seu cartucho, da [página de versões](../../../releases).
+
+---
+
+## 1. Faça uma cópia do cartão
+
+1. Ponha o SD no computador e crie nele uma pasta vazia.
+2. Copie para ela **tudo** o que há no cartão, também os arquivos ocultos.
+3. Confira se os **saves** e o **menu original** estão na cópia.
+
+Para voltar atrás, copie tudo de volta.
+
+## 2. Experimente, sem trocar nada
+
+1. Do zip, abra a pasta `1-experimentar` e copie o que há nela para a raiz do cartão: o `n64drive.z64` e a pasta `.n64`.
+2. No N64, abra o `n64drive.z64` pelo menu que já está no cartucho, como um jogo.
+3. Vá em *Opções → EverDrive → Testar o cartucho e o cartão*.
+4. Abra um jogo cujo save não faça falta.
+
+> Neste passo, o RESET pode voltar para o menu antigo. O save só é guardado quando o N64DRIVE abrir de novo, sem desligar antes.
+
+## 3. Troque o menu
+
+Só faça isto se o passo 2 funcionou.
+
+1. Se jogou algo, aperte RESET e espere o menu antigo voltar antes de desligar.
+2. No computador, guarde o menu original com outro nome. Por exemplo, `OS64.v64` vira `OS64.v64.antigo`.
+3. Copie o que há na pasta `2-trocar-o-menu` do zip para a raiz do cartão. O arquivo vai para este lugar:
+
+| Cartucho | Arquivo no cartão |
+|---|---|
+| **ED64 Plus** | `ED64P/OS64P.V64` |
+| **EverDrive 64 V1, V2, V2.5, V3, X5 e X7** | `ED64/OS64.v64` |
+| **EverDrive 64 PRO** | `ed64/menu.n64` |
+| **SummerCart64** | `sc64menu.n64`, na raiz |
+
+Só quer esse arquivo? Está em [`boot/menus/`](../boot/menus), numa pasta por cartucho. É sempre o mesmo menu, só com o nome que cada cartucho procura. Se o seu cartão não tem essa pasta, pare: o cartucho pode ser outro.
+
+**Para voltar ao menu original:** apague o arquivo novo e devolva o nome do antigo.
+
+---
+
+## 💾 Como o save funciona em cada um
+
+| Cartucho | Quando o save vai para o cartão |
+|---|---|
+| **ED64 Plus, V1 a V3, X5 e X7** | Quando você aperta **RESET** e o menu volta. **Nunca desligue direto depois de salvar.** |
+| **SummerCart64** | Sozinho, cerca de 1 segundo depois de o jogo salvar. |
+| **EverDrive 64 PRO** | A própria placa guarda. |
+
+- Os saves ficam em `.n64/saves/`, com a versão anterior guardada ao lado.
+- No menu, "SAVE GUARDADO" confirma que deu certo.
+- **X5 e X7:** o menu testa a placa ao ligar e só guarda os tipos de save que ela provou. Veja em *Opções → EverDrive → Teste do save*. Se aparecer "Não" em tudo, não jogue nada que precise salvar.
+
+---
+
+## 🧪 Ajude a testar
+
+ED64 Plus é o único cartucho já usado com este menu num console de verdade. Se você tem outro, teste e conte nos [pedidos](../../../issues):
+
+1. O menu abre? A lista mostra os jogos?
+2. Um jogo abre? O RESET volta ao menu?
+3. Salve num jogo, volte ao menu, desligue, ligue e abra de novo. O save está lá?
+4. O nome da placa está certo em *Informações do cartucho*?
+5. *Opções → EverDrive → Gravar o diagnóstico no cartão*: mande o arquivo `.n64/config/n64diag.txt`.
+
+---
+
+## ❓ Problemas comuns
+
+| O que acontece | O que fazer |
+|---|---|
+| A TV não mostra a imagem, ou ela treme | Aperte **L, R e Z juntos**: troca a resolução. |
+| Um jogo fica em tela preta | *Opções do jogo* (START na ficha): desligue *Menu e trapaças*. Se for um jogo modificado, tente *Chip (CIC)* e *Limpar a memória*. |
+| O jogo não salva | *Opções do jogo → Tipo de save*. |
+| A imagem é cortada nas beiras | *Opções → Aparência → Ligação*, ou *Console N64 → Ajuste de imagem*. |
+| O menu avisa que um arquivo está com defeito | Copie os saves para o computador, verifique o cartão nele e copie de novo o arquivo que o aviso mostra. |
+| A tela parou | Anote o jogo e o que você fez antes, e mande com o `n64diag.txt`. |

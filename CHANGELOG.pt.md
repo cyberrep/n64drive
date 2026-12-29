@@ -1,0 +1,82 @@
+# 📝 Histórico de versões
+
+[← Voltar ao início](README.pt.md) · [English](CHANGELOG.md) · **Português** · [Español](CHANGELOG.es.md)
+
+Tudo o que mudou no **menu** (`n64drive.z64`), na **página** e no **conversor de PC**, da versão mais nova para a mais antiga.
+
+- [Menu — 1.0](#menu--10)
+- [Menu — antes da 1.0 (versões 0.x)](#menu--antes-da-10-versões-0x)
+- [Página e conversor de PC](#página-e-conversor-de-pc)
+
+---
+
+## Menu — 1.0
+
+Primeira versão pública. Reúne tudo o que foi feito nas versões de desenvolvimento, até a 0.2.7.
+
+**O que a 1.0 tem, em resumo**
+- **Um arquivo só** para ED64 Plus, EverDrive 64 V1 a V3, X5, X7, PRO e SummerCart64. O menu descobre o cartucho sozinho.
+- **6 modos de exibição**: Lista, Capas, Carrossel, Carrossel FX, Vitrine e Faixa.
+- **480i e 240p** em qualquer console, NTSC e PAL, com ajustes prontos para TV de tubo, LCD no cabo AV e RGB com escalador.
+- **Menu dentro do jogo**: continuar, trapaças, resetar e voltar ao menu.
+- **Trapaças**: pacote com até 100 por jogo, e as suas, com códigos do GameShark.
+- **Correções** `.ips`, `.aps`, `.bps`, `.ups` e `.xdelta`, e opções próprias de cada jogo.
+- **Saves e Controller Pak**: gerenciador, backup, restauração e a versão anterior guardada.
+- **Favoritos, recentes, estatísticas, filtro e ordenação.**
+- **Vídeo com som, 10 músicas de fundo** e efeitos sonoros.
+- **6 idiomas** e assistente de configuração.
+
+**O que ainda não foi confirmado**
+- EverDrive 64 V1 a V3, X5, X7, PRO e SummerCart64 foram testados só no computador. No X5 e no X7 o save pode não funcionar: o menu testa a placa e avisa.
+
+---
+
+## Menu — antes da 1.0 (versões 0.x)
+
+As versões de desenvolvimento, da mais nova para a mais antiga.
+
+### 0.2 — Cada jogo e cada cartucho do seu jeito
+- **Opções do jogo**: tipo de save, TV, correção, chip (CIC), limpar a memória, e menu e trapaças só para aquele jogo.
+- **Correções** `.ips` e `.aps`, depois também `.bps`, `.ups` e `.xdelta`.
+- **Jogo modificado** volta a abrir: o menu refaz a conta de verificação.
+- **Trapaças criadas por você**, na tela do console.
+- **Menu dentro do jogo mais nítido**, com imagem própria, do mesmo tamanho em qualquer jogo.
+- **Funções próprias de cada cartucho**: teste do save (X5 e X7), relógio nos jogos (PRO) e RESET reabre o jogo (SummerCart64).
+- **Jogos de outros consoles** na lista, com emuladores que você põe no cartão.
+- **Abrir o último jogo ao ligar** e **formatar o Controller Pak**.
+- **Menu organizado como o do 3DO**, com os mesmos nomes, ordem e grupos.
+
+### 0.1 — Som, vídeo e menu dentro do jogo
+- **10 músicas de fundo** e **prévia em vídeo com som**.
+- **Filtro** por gênero e país.
+- **SummerCart64** entre os cartuchos.
+- **Voltar ao menu sem o RESET** e o **menu dentro do jogo**.
+- **Trapaças**, num pacote só, reconhecidas pelo código do jogo.
+- **Capas desenhadas pelo chip de vídeo** do N64: carrosséis bem mais rápidos.
+- **Cartões grandes**: testado com 20 mil jogos com Expansion Pak.
+- **Leitura do cartão conferida**: se uma leitura falha, o menu lê de novo e avisa qual arquivo está com defeito.
+- **Informações do console** completas e extração da memória para o cartão.
+
+### 0.0 — Do primeiro teste ao menu completo
+De 24 a 25 de dezembro de 2026.
+- Tela principal no formato do 3DO, com Favoritos, Recentes, Jogos, Estatísticas e Opções.
+- Abrir jogos `.z64`, `.v64` e `.n64`, com os saves guardados no cartão.
+- Os 6 modos de exibição, a ficha do jogo e as opções completas, em 6 idiomas.
+- Gerenciador de saves e do Controller Pak.
+- Tela em 640 × 480 e 320 × 240, a opção Ligação, a borda e as cores para cada TV.
+- Capas e telas em formato próprio do N64, soltas ou em pacote.
+- Data e hora nos cartuchos com relógio.
+
+---
+
+## Página e conversor de PC
+
+### 1.0
+- **O menu vem deste repositório**: a página baixa sempre a versão atual e confere o arquivo antes de gravar.
+- **Escolha do cartucho** e do jeito de instalar: abrir como um jogo ou trocar o menu, sempre com cópia do menu antigo.
+- **Capas, telas e dados** dos jogos buscados no Libretro.
+- **Músicas e trapaças** copiadas para o cartão.
+- **Renomear os jogos** para o nome oficial, levando junto saves, trapaças, correções, favoritos e imagens.
+- **As suas mídias**: imagens, vídeos e músicas do seu computador, convertidos na hora.
+- **Opções do menu** com prévia, em 6 idiomas.
+- **Conversor de PC** para quem tem muitas imagens ou vídeos.
