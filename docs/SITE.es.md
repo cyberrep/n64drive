@@ -15,7 +15,7 @@
 - Un **ordenador** (Windows, Mac o Linux). El móvil y la tableta no sirven.
 - **Chrome, Edge, Brave, Opera o Vivaldi**. En Firefox y Safari la página se abre, pero solo muestra la demostración: esos navegadores no dejan grabar en la tarjeta.
 - Tu **tarjeta SD**, con los juegos de N64 ya dentro (`.z64`, `.v64` o `.n64`).
-- Internet. El menú viene de este repositorio; las portadas, las capturas y los datos vienen de Libretro.
+- Internet. El menú y las descripciones vienen de este repositorio; las portadas, las capturas y los datos vienen de Libretro.
 
 **No se proporcionan juegos, BIOS ni emuladores.**
 
@@ -79,7 +79,8 @@ Si el navegador no puede renombrar, la página ofrece un archivo `.bat` para Win
 - **Menú N64DRIVE** — cómo instalar, igual que en la etapa 1.
 - **Portadas** — la **caja del juego** o un **cartucho** dibujado con el arte de la caja.
 - **Capturas** — **durante el juego** o la **pantalla de título**.
-- **Datos de los juegos** — año, género, desarrolladora, distribuidora y jugadores. Libretro no tiene descripciones: si tienes un `gamelist.xml` tuyo, elígelo en **Descripciones**.
+- **Datos de los juegos** — año, género, desarrolladora, distribuidora y jugadores.
+- **Copiar las descripciones** — el texto de cada juego, en español, inglés o portugués, según el idioma elegido. Francés, italiano y alemán usan el inglés. ¿Tienes un `gamelist.xml` tuyo? Elígelo en **Usar mis descripciones**: vale más.
 - **Idioma del menú y de los datos.**
 - **Música** y **Trucos** — copia las músicas de N64DRIVE y el paquete de trucos. Ya vienen en **Sí**.
 - **Guardar las imágenes** — en un paquete `.pak` o en archivos sueltos.
@@ -145,5 +146,5 @@ Al cambiar el menú, la página guarda el anterior junto al nuevo: el del fabric
 ## 🧰 Lo que la página no hace
 
 - Funcionar en Firefox, en Safari o en el móvil.
-- Descargar juegos, vídeos o descripciones.
+- Descargar juegos o vídeos.
 - Abrir vídeos en `.avi` y otros formatos que el navegador no lee. Para eso existe el **[conversor de PC](MANUAL.es.md)**.

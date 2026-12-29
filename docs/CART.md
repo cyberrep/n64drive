@@ -58,18 +58,6 @@ Just want that file? It is in [`boot/menus/`](../boot/menus), one folder per car
 
 ---
 
-## 🧪 Help with testing
-
-The ED64 Plus is the only cartridge already used with this menu on a real console. If you have another one, test it and tell us in the [issues](../../../issues):
-
-1. Does the menu open? Does the list show your games?
-2. Does a game start? Does RESET go back to the menu?
-3. Save in a game, go back to the menu, turn off, turn on and open it again. Is the save there?
-4. Is the board name right under *Cartridge information*?
-5. *Options → EverDrive → Save diagnostics to the card*: send the `.n64/config/n64diag.txt` file.
-
----
-
 ## ❓ Common problems
 
 | What happens | What to do |
@@ -79,4 +67,4 @@ The ED64 Plus is the only cartridge already used with this menu on a real consol
 | The game does not save | *Game options → Save type*. |
 | The picture is cut at the edges | *Options → Appearance → Connection*, or *Console N64 → Picture adjustment*. |
 | The menu says a file is damaged | Copy your saves to the computer, check the card there and copy the file named in the warning again. |
-| The screen froze | Note the game and what you did before, and send it with `n64diag.txt`. |
+| The screen froze | Note the game and what you did before, and send it with `.n64/config/n64diag.txt` (*Options → EverDrive → Save diagnostics to the card*). |

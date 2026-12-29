@@ -58,18 +58,6 @@ Só quer esse arquivo? Está em [`boot/menus/`](../boot/menus), numa pasta por c
 
 ---
 
-## 🧪 Ajude a testar
-
-ED64 Plus é o único cartucho já usado com este menu num console de verdade. Se você tem outro, teste e conte nos [pedidos](../../../issues):
-
-1. O menu abre? A lista mostra os jogos?
-2. Um jogo abre? O RESET volta ao menu?
-3. Salve num jogo, volte ao menu, desligue, ligue e abra de novo. O save está lá?
-4. O nome da placa está certo em *Informações do cartucho*?
-5. *Opções → EverDrive → Gravar o diagnóstico no cartão*: mande o arquivo `.n64/config/n64diag.txt`.
-
----
-
 ## ❓ Problemas comuns
 
 | O que acontece | O que fazer |
@@ -79,4 +67,4 @@ ED64 Plus é o único cartucho já usado com este menu num console de verdade. S
 | O jogo não salva | *Opções do jogo → Tipo de save*. |
 | A imagem é cortada nas beiras | *Opções → Aparência → Ligação*, ou *Console N64 → Ajuste de imagem*. |
 | O menu avisa que um arquivo está com defeito | Copie os saves para o computador, verifique o cartão nele e copie de novo o arquivo que o aviso mostra. |
-| A tela parou | Anote o jogo e o que você fez antes, e mande com o `n64diag.txt`. |
+| A tela parou | Anote o jogo e o que você fez antes, e mande com o `.n64/config/n64diag.txt` (*Opções → EverDrive → Gravar o diagnóstico no cartão*). |

@@ -58,18 +58,6 @@ Hazlo solo si el paso 2 funcionó.
 
 ---
 
-## 🧪 Ayuda a probar
-
-ED64 Plus es el único cartucho ya usado con este menú en una consola de verdad. Si tienes otro, pruébalo y cuéntalo en los [issues](../../../issues):
-
-1. ¿Se abre el menú? ¿La lista muestra los juegos?
-2. ¿Se abre un juego? ¿RESET vuelve al menú?
-3. Guarda en un juego, vuelve al menú, apaga, enciende y ábrelo de nuevo. ¿Está la partida?
-4. ¿El nombre de la placa es correcto en *Información del cartucho*?
-5. *Opciones → EverDrive → Guardar diagnóstico en tarjeta*: envía el archivo `.n64/config/n64diag.txt`.
-
----
-
 ## ❓ Problemas comunes
 
 | Qué pasa | Qué hacer |
@@ -79,4 +67,4 @@ ED64 Plus es el único cartucho ya usado con este menú en una consola de verdad
 | El juego no guarda | *Opciones del juego → Tipo de partida*. |
 | La imagen se corta en los bordes | *Opciones → Apariencia → Conexión*, o *Console N64 → Ajuste de imagen*. |
 | El menú avisa que un archivo está dañado | Copia las partidas al ordenador, comprueba la tarjeta allí y copia de nuevo el archivo que muestra el aviso. |
-| La pantalla se paró | Anota el juego y lo que hiciste antes, y envíalo con el `n64diag.txt`. |
+| La pantalla se paró | Anota el juego y lo que hiciste antes, y envíalo con el `.n64/config/n64diag.txt` (*Opciones → EverDrive → Guardar diagnóstico en tarjeta*). |

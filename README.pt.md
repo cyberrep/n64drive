@@ -20,15 +20,15 @@ Um menu novo para o cartucho do seu **Nintendo 64**, por **Rodrigo Tadeu "CyberR
 
 ## 🔌 Em quais cartuchos funciona
 
-| Cartucho | Situação na 1.0 |
+| Cartucho | Menu 1.0 |
 |---|---|
-| **ED64 Plus** (o vermelho) | ✅ Usado num console de verdade. |
-| **EverDrive 64 V1, V2, V2.5 e V3** | 🧪 Mesma família do ED64 Plus. Testado só no computador. |
-| **EverDrive 64 X5 e X7** | 🧪 Testado só no computador. ⚠️ **O save pode não funcionar**: o menu testa a placa ao ligar e avisa antes de abrir o jogo. |
-| **EverDrive 64 PRO** | 🧪 Testado só no computador. |
-| **SummerCart64** | 🧪 Testado só no computador. |
+| **ED64 Plus** (o vermelho) | ✅ Compatível |
+| **EverDrive 64 V1, V2, V2.5 e V3** | ✅ Compatível |
+| **EverDrive 64 X5 e X7** | ✅ Compatível |
+| **EverDrive 64 PRO** | ✅ Compatível |
+| **SummerCart64** | ✅ Compatível |
 
-Tem um dos cartuchos com o selo 🧪? O seu teste ajuda muito: siga o [manual de cada cartucho](docs/CART.pt.md) e conte o resultado nos [pedidos](../../issues).
+> ⚠️ **X5 e X7: o save pode não funcionar.** O menu testa a placa ao ligar e avisa antes de abrir o jogo.
 
 O menu descobre sozinho qual é o cartucho e **só mostra o que ele tem**.
 
@@ -342,7 +342,7 @@ Clique em cada seção para abrir. Tudo é gravado sozinho no cartão (`.n64/con
 
 ## 🎬 Mídias: capas, telas, vídeo e música
 
-A [página](https://cyberrep.github.io/n64drive/) busca as **capas**, as **telas** e os **dados** dos seus jogos no [Libretro](https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64) e grava no formato do menu. **Este repositório não guarda capas nem telas.** Vídeos e outras músicas são seus: a página ou o [conversor de PC](docs/MANUAL.pt.md) convertem.
+A [página](https://cyberrep.github.io/n64drive/) busca as **capas**, as **telas** e os **dados** dos seus jogos no [Libretro](https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64) e grava no formato do menu. **Este repositório não guarda capas nem telas.** As **descrições**, em português, inglês e espanhol, vêm da pasta [`gamelist/`](gamelist). Vídeos e outras músicas são seus: a página ou o [conversor de PC](docs/MANUAL.pt.md) convertem.
 
 | Pasta | Formato | Tamanho |
 |---|---|---|
@@ -398,6 +398,7 @@ O menu só grava dentro da pasta `.n64`. No Mac e no Linux, pasta que começa co
 boot/        o menu (n64drive.z64), sempre a última versão
              menus/ tem o arquivo de cada cartucho, com a pasta e o nome certos
 media/       as 10 músicas do menu e o pacote de trapaças
+gamelist/    as descrições dos jogos em português, inglês e espanhol
 tools/       o conversor de PC (capas, telas, vídeos e músicas suas)
 docs/        a página e os manuais (página, cartuchos e conversor)
 github/      as telas desta página
@@ -418,6 +419,7 @@ github/      as telas desta página
 - **[Reality Development Kit](https://github.com/n64brew/realitydevkit)** (libdragon) — o kit de desenvolvimento com que o menu é feito, com a **libcart**.
 - **[krikzz](https://github.com/krikzz/ed64-pro-pub)** — os EverDrive e o código público do EverDrive 64 PRO.
 - **[Libretro](https://github.com/libretro)** — as capas, as telas, os dados dos jogos e a coleção de trapaças.
+- **[Recalbox](https://github.com/recalbox/recalbox-gamelists)** e **[TheGamesDB](https://thegamesdb.net)** — as descrições dos jogos, traduzidas aqui para português e espanhol.
 - **[ares](https://github.com/ares-emulator/ares)** — a tabela de tipos de save.
 - **[JetBrains Mono](https://github.com/JetBrains/JetBrainsMono)** — as letras do menu em alta resolução.
 

@@ -182,6 +182,13 @@ Cheats from **libretro-database**, by the Libretro/RetroArch team and contributo
 
 Changes: merged into one file, indexed by cartridge code and revision; a short list per game (up to 100); unsupported, duplicate, unclear and harmful cheats removed; some names adjusted. `cheats.pak` stays under CC BY-SA 4.0: the restrictions in [LICENSE.md](LICENSE.md) do not apply to it. The full notice is in [media/cheats/LICENCA.txt](media/cheats/LICENCA.txt).
 
+## Game descriptions (`gamelist/`)
+
+- `gamelist.en.xml`: the unmodified N64 gamelist from **recalbox-gamelists** — https://github.com/recalbox/recalbox-gamelists — a repository under the **GNU GPL v2** ([copy](gamelist/LICENSE-recalbox-gamelists.txt)).
+- `gamelist.pt.xml` and `gamelist.es.xml`: the same file, with the descriptions translated by N64DRIVE (December 2026).
+
+The texts come from **TheGamesDB** (https://thegamesdb.net) and belong to their respective owners. The restrictions in [LICENSE.md](LICENSE.md) do not apply to this folder.
+
 ## PC converter
 
 It uses, without including them: **Python**, **Pillow**, **NumPy** and **FFmpeg**, each under its own license.

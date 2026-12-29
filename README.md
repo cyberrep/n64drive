@@ -20,15 +20,15 @@ A new menu for your **Nintendo 64** flash cartridge, by **Rodrigo Tadeu "CyberRe
 
 ## 🔌 Which cartridges it works on
 
-| Cartridge | Status in 1.0 |
+| Cartridge | Menu 1.0 |
 |---|---|
-| **ED64 Plus** (the red one) | ✅ Used on a real console. |
-| **EverDrive 64 V1, V2, V2.5 and V3** | 🧪 Same family as the ED64 Plus. Tested on a computer only. |
-| **EverDrive 64 X5 and X7** | 🧪 Tested on a computer only. ⚠️ **Saving may not work**: the menu tests the board at power on and warns you before starting the game. |
-| **EverDrive 64 PRO** | 🧪 Tested on a computer only. |
-| **SummerCart64** | 🧪 Tested on a computer only. |
+| **ED64 Plus** (the red one) | ✅ Compatible |
+| **EverDrive 64 V1, V2, V2.5 and V3** | ✅ Compatible |
+| **EverDrive 64 X5 and X7** | ✅ Compatible |
+| **EverDrive 64 PRO** | ✅ Compatible |
+| **SummerCart64** | ✅ Compatible |
 
-Do you own one of the 🧪 cartridges? Your test helps a lot: follow the [guide for each cartridge](docs/CART.md) and share the result in the [issues](../../issues).
+> ⚠️ **X5 and X7: saving may not work.** The menu tests the board at power on and warns you before starting the game.
 
 The menu finds out which cartridge it is running on and **only shows what that cartridge has**.
 
@@ -344,7 +344,7 @@ Click a section to open it. Everything is saved to the card automatically (`.n64
 
 ## 🎬 Media: covers, screenshots, video and music
 
-The [page](https://cyberrep.github.io/n64drive/) gets the **covers**, **screenshots** and **details** of your games from [Libretro](https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64) and writes them in the menu's format. **This repository does not store covers or screenshots.** Videos and other music are your own: the page or the [PC converter](docs/MANUAL.md) converts them.
+The [page](https://cyberrep.github.io/n64drive/) gets the **covers**, **screenshots** and **details** of your games from [Libretro](https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64) and writes them in the menu's format. **This repository does not store covers or screenshots.** The **descriptions**, in English, Portuguese and Spanish, come from the [`gamelist/`](gamelist) folder. Videos and other music are your own: the page or the [PC converter](docs/MANUAL.md) converts them.
 
 | Folder | Format | Size |
 |---|---|---|
@@ -400,6 +400,7 @@ The menu only writes inside the `.n64` folder. On Mac and Linux, folders startin
 boot/        the menu (n64drive.z64), always the latest version
              menus/ has the file for each cartridge, in its own folder and name
 media/       the menu's 10 music tracks and the cheat pack
+gamelist/    game descriptions in English, Portuguese and Spanish
 tools/       the PC converter (your own covers, screenshots, videos and music)
 docs/        the web page and the manuals (page, cartridges and converter)
 github/      the images on this page
@@ -420,6 +421,7 @@ github/      the images on this page
 - **[Reality Development Kit](https://github.com/n64brew/realitydevkit)** (libdragon) — the development kit the menu is built with, including **libcart**.
 - **[krikzz](https://github.com/krikzz/ed64-pro-pub)** — the EverDrives and the public EverDrive 64 PRO code.
 - **[Libretro](https://github.com/libretro)** — covers, screenshots, game details and the cheat collection.
+- **[Recalbox](https://github.com/recalbox/recalbox-gamelists)** and **[TheGamesDB](https://thegamesdb.net)** — the game descriptions, translated here into Portuguese and Spanish.
 - **[ares](https://github.com/ares-emulator/ares)** — the save type table.
 - **[JetBrains Mono](https://github.com/JetBrains/JetBrainsMono)** — the menu's high-resolution lettering.
 

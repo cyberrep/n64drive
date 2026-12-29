@@ -15,7 +15,7 @@
 - A **computer** (Windows, Mac or Linux). Phones and tablets won't work.
 - **Chrome, Edge, Brave, Opera or Vivaldi**. The page opens in Firefox and Safari, but only shows the demo: those browsers don't allow writing to the card.
 - Your **SD card**, with your N64 games already on it (`.z64`, `.v64` or `.n64`).
-- Internet. The menu comes from this repository; covers, screenshots and details come from Libretro.
+- Internet. The menu and the descriptions come from this repository; covers, screenshots and details come from Libretro.
 
 **Games, BIOS files and emulators are not provided.**
 
@@ -79,7 +79,8 @@ If the browser cannot rename, the page offers a `.bat` file for Windows: put it 
 - **N64DRIVE menu** — how to install, same as stage 1.
 - **Covers** — the **game box**, or a drawn **cartridge** with the box art.
 - **Screenshots** — **in game** or the **title screen**.
-- **Game details** — year, genre, developer, publisher and players. Libretro has no descriptions: if you have a `gamelist.xml` of your own, choose it under **Descriptions**.
+- **Game details** — year, genre, developer, publisher and players.
+- **Copy the descriptions** — the text for each game, in English, Portuguese or Spanish, following the language you chose. French, Italian and German use English. Do you have a `gamelist.xml` of your own? Choose it under **Use my own descriptions**: yours comes first.
 - **Language of the menu and details.**
 - **Music** and **Cheats** — copies the N64DRIVE music and the cheat pack. Both are set to **Yes**.
 - **Store the images** — in a `.pak` pack or as separate files.
@@ -145,5 +146,5 @@ When it replaces the menu, the page keeps the previous one next to the new one: 
 ## 🧰 What the page doesn't do
 
 - Work in Firefox, Safari or on a phone.
-- Download games, videos or descriptions.
+- Download games or videos.
 - Open `.avi` videos and other formats the browser can't read. The **[PC converter](MANUAL.md)** does that.

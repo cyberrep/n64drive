@@ -15,7 +15,7 @@
 - Um **computador** (Windows, Mac ou Linux). Celular e tablet não servem.
 - **Chrome, Edge, Brave, Opera ou Vivaldi**. No Firefox e no Safari a página abre, mas só mostra a demonstração: esses navegadores não deixam gravar no cartão.
 - O seu **cartão SD**, com os jogos de N64 já dentro (`.z64`, `.v64` ou `.n64`).
-- Internet. O menu vem deste repositório; as capas, as telas e os dados vêm do Libretro.
+- Internet. O menu e as descrições vêm deste repositório; as capas, as telas e os dados vêm do Libretro.
 
 **Jogos, BIOS e emuladores não são fornecidos.**
 
@@ -79,7 +79,8 @@ Se o navegador não conseguir renomear, a página oferece um arquivo `.bat` para
 - **Menu N64DRIVE** — como instalar, igual à etapa 1.
 - **Capas** — a **caixa do jogo** ou um **cartucho** desenhado com a arte da caixa.
 - **Telas** — **durante o jogo** ou a **tela de título**.
-- **Dados dos jogos** — ano, gênero, desenvolvedora, produtora e jogadores. O Libretro não tem descrições: se você tem um `gamelist.xml` seu, escolha em **Descrições**.
+- **Dados dos jogos** — ano, gênero, desenvolvedora, produtora e jogadores.
+- **Copiar as descrições** — o texto de cada jogo, em português, inglês ou espanhol, conforme o idioma escolhido. Francês, italiano e alemão usam o inglês. Tem um `gamelist.xml` seu? Escolha em **Usar as minhas descrições**: ele vale mais.
 - **Idioma do menu e dos dados.**
 - **Música** e **Trapaças** — copia as músicas do N64DRIVE e o pacote de trapaças. Já vêm em **Sim**.
 - **Guardar as imagens** — num pacote `.pak` ou em arquivos soltos.
@@ -145,5 +146,5 @@ Ao trocar o menu, a página guarda o anterior ao lado do novo: o do fabricante c
 ## 🧰 O que a página não faz
 
 - Funcionar no Firefox, no Safari ou no celular.
-- Baixar jogos, vídeos ou descrições.
+- Baixar jogos ou vídeos.
 - Abrir vídeos em `.avi` e outros formatos que o navegador não lê. Para isso existe o **[conversor de PC](MANUAL.pt.md)**.

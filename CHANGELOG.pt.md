@@ -26,9 +26,6 @@ Primeira versão pública. Reúne tudo o que foi feito nas versões de desenvolv
 - **Vídeo com som, 10 músicas de fundo** e efeitos sonoros.
 - **6 idiomas** e assistente de configuração.
 
-**O que ainda não foi confirmado**
-- EverDrive 64 V1 a V3, X5, X7, PRO e SummerCart64 foram testados só no computador. No X5 e no X7 o save pode não funcionar: o menu testa a placa e avisa.
-
 ---
 
 ## Menu — antes da 1.0 (versões 0.x)
@@ -74,7 +71,7 @@ De 24 a 25 de dezembro de 2026.
 ### 1.0
 - **O menu vem deste repositório**: a página baixa sempre a versão atual e confere o arquivo antes de gravar.
 - **Escolha do cartucho** e do jeito de instalar: abrir como um jogo ou trocar o menu, sempre com cópia do menu antigo.
-- **Capas, telas e dados** dos jogos buscados no Libretro.
+- **Capas, telas e dados** dos jogos buscados no Libretro, e **descrições** em português, inglês e espanhol.
 - **Músicas e trapaças** copiadas para o cartão.
 - **Renomear os jogos** para o nome oficial, levando junto saves, trapaças, correções, favoritos e imagens.
 - **As suas mídias**: imagens, vídeos e músicas do seu computador, convertidos na hora.

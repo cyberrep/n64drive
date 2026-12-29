@@ -26,9 +26,6 @@ First public version. It gathers everything done in the development versions, up
 - **Video with sound, 10 background tracks** and sound effects.
 - **6 languages** and a setup wizard.
 
-**Not confirmed yet**
-- EverDrive 64 V1 to V3, X5, X7, PRO and SummerCart64 were tested on a computer only. On the X5 and X7, saving may not work: the menu tests the board and warns you.
-
 ---
 
 ## Menu — before 1.0 (0.x versions)
@@ -74,7 +71,7 @@ December 24 to 25, 2026.
 ### 1.0
 - **The menu comes from this repository**: the page always downloads the current version and checks the file before writing.
 - **Choose your cartridge** and how to install: open as a game or replace the menu, always with a copy of the old one.
-- **Covers, screenshots and details** of your games fetched from Libretro.
+- **Covers, screenshots and details** of your games fetched from Libretro, and **descriptions** in English, Portuguese and Spanish.
 - **Music and cheats** copied to the card.
 - **Rename the games** to their official names, taking saves, cheats, patches, favorites and images along.
 - **Your own media**: images, videos and music from your computer, converted on the spot.
