@@ -44,16 +44,22 @@ Hazlo solo si el paso 2 funcionó.
 
 ---
 
+> 🎮 **¿Pusiste juegos nuevos en la tarjeta desde el ordenador?** En la consola, elige *Opciones → EverDrive → Leer la tarjeta de nuevo*. El menú guarda la lista de juegos y se abre con ella. ¿Prefieres que la lea siempre? Pon *Leer al encender* en **Sí**.
+
+---
+
 ## 💾 Cómo funciona el guardado en cada uno
 
 | Cartucho | Cuándo va la partida a la tarjeta |
 |---|---|
-| **ED64 Plus, V1 a V3, X5 y X7** | Cuando pulsas **RESET** y vuelve el menú. **Nunca apagues justo después de guardar.** |
+| **ED64 Plus, V1, V2, V2.5 y X5** | Cuando pulsas **RESET** y vuelve el menú. **Nunca apagues justo después de guardar.** |
+| **V3 y X7** | Cuando pulsas RESET o, si apagas directamente, cuando **enciendes de nuevo**: la batería del cartucho conserva la partida hasta entonces. |
 | **SummerCart64** | Solo, cerca de 1 segundo después de que el juego guarde. |
 | **EverDrive 64 PRO** | La guarda la propia placa. |
 
 - Las partidas están en `.n64/saves/`, con la versión anterior al lado.
 - En el menú, el aviso de partida guardada confirma que salió bien.
+- **V3 y X7:** la primera vez, prueba con una partida que no te importe perder: guarda, apaga, enciende y mira si aparece el aviso de partida guardada. Si la batería está gastada, el menú avisa y mantiene la partida que ya estaba en la tarjeta. En ese caso, usa RESET.
 - **X5 y X7:** el menú prueba la placa al encender y solo guarda los tipos de partida que ella demostró. Mira *Opciones → EverDrive → Prueba del guardado*. Si todo dice "No", no juegues nada que necesite guardar.
 
 ---
@@ -64,6 +70,7 @@ Hazlo solo si el paso 2 funcionó.
 |---|---|
 | La TV no muestra la imagen, o tiembla | Pulsa **L, R y Z a la vez**: cambia la resolución. |
 | Un juego se queda en pantalla negra | *Opciones del juego* (START en la ficha): apaga *Menú y trucos*. Si es un juego modificado, prueba *Chip (CIC)* y *Limpiar la memoria*. |
+| Un juego no se abre | La pantalla muestra el motivo y un código. Hazle una foto y envíala en los [issues](../../../issues), con el modelo del cartucho. |
 | El juego no guarda | *Opciones del juego → Tipo de partida*. |
 | La imagen se corta en los bordes | *Opciones → Apariencia → Conexión*, o *Console N64 → Ajuste de imagen*. |
 | El menú avisa que un archivo está dañado | Copia las partidas al ordenador, comprueba la tarjeta allí y copia de nuevo el archivo que muestra el aviso. |

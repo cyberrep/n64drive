@@ -10,7 +10,7 @@ A new menu for your **Nintendo 64** flash cartridge, by **Rodrigo Tadeu "CyberRe
 
 > 🎮 **In-game menu and cheats.** Hold three buttons and a small window opens over the game: continue, turn cheats on, reset or go back to the menu. [How it works](#️-in-game-menu).
 
-**Current version:** menu **1.0** · [version history](CHANGELOG.md)
+**Current version:** menu **1.1** · [version history](CHANGELOG.md)
 
 > [!CAUTION]
 > ### ⚠️ Copy your card first
@@ -20,7 +20,7 @@ A new menu for your **Nintendo 64** flash cartridge, by **Rodrigo Tadeu "CyberRe
 
 ## 🔌 Which cartridges it works on
 
-| Cartridge | Menu 1.0 |
+| Cartridge | Menu 1.1 |
 |---|---|
 | **ED64 Plus** (the red one) | ✅ Compatible |
 | **EverDrive 64 V1, V2, V2.5 and V3** | ✅ Compatible |
@@ -28,7 +28,7 @@ A new menu for your **Nintendo 64** flash cartridge, by **Rodrigo Tadeu "CyberRe
 | **EverDrive 64 PRO** | ✅ Compatible |
 | **SummerCart64** | ✅ Compatible |
 
-> ⚠️ **X5 and X7: saving may not work.** The menu tests the board at power on and warns you before starting the game.
+> 💾 **X5 and X7:** the menu tests saving on the board at power on. If the board does not pass, it warns you before starting the game.
 
 The menu finds out which cartridge it is running on and **only shows what that cartridge has**.
 
@@ -109,7 +109,9 @@ The screenshots are in Portuguese; the menu has 6 languages.
 
 Prefer to do it by hand? Download the zip for your cartridge from the [releases page](../../releases) and follow the [guide for each cartridge](docs/CART.md).
 
-> 💾 **ED64 Plus and EverDrive V1 to V3, X5 and X7: press RESET before turning off.** After saving in the game, press RESET and wait for the menu to come back. That is when the save goes to the card. If you just turn the console off, that session's save is lost; the earlier one is kept.
+> 💾 **ED64 Plus and EverDrive V1, V2, V2.5 and X5: press RESET before turning off.** After saving in the game, press RESET and wait for the menu to come back. That is when the save goes to the card. If you just turn the console off, that session's save is lost; the earlier one is kept.
+>
+> **V3 and X7:** you can turn off after saving. The cartridge battery holds the save, and it goes to the card when you turn the console on again: the menu tells you the game was saved. The first time, check that message with a save you can afford to lose. If the menu says the battery did not hold, use RESET.
 
 ---
 
@@ -300,8 +302,8 @@ Click a section to open it. Everything is saved to the card automatically (`.n64
 |---|---|
 | **Cartridge information** · **Features** | The board model and what it has. |
 | **Card information** | Format, size, free space, games, covers and screenshots. |
-| **Read the card again** | Rebuilds the game list. |
-| **Read at power on** | Yes · Only new · No. |
+| **Read the card again** | Rebuilds the game list. Use it when you add or remove games without the page. |
+| **Read at power on** | Yes · Only new · **No** (default). With No, the console uses the saved list. *Only new* checks only the root of the card. |
 | **Date and time** | Only with a clock on the cartridge. |
 | **Test the cartridge and card** | Says what is fine and what needs attention. |
 | **Save diagnostics to the card** | Creates `.n64/config/n64diag.txt`, to attach when asking for help. |
@@ -408,7 +410,7 @@ github/      the images on this page
 
 ---
 
-## ❓ What 1.0 does not have
+## ❓ What the menu does not have
 
 - Wi-Fi, Bluetooth and Homebrew: the cartridges listed have no radio.
 - Save states (freezing the game at any point).

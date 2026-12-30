@@ -111,13 +111,17 @@ Al final, **"Lo que faltó"** enumera los juegos que quedaron sin algún medio.
 
 <p align="center"><img src="../github/site-5-gravar.png" width="640" alt="Grabar"></p>
 
-> 💾 **ED64 Plus y EverDrive V1 a V3, X5 y X7:** después de guardar en el juego, pulsa **RESET** y espera a que vuelva el menú antes de apagar. Es entonces cuando la partida va a la tarjeta.
+> 💾 **ED64 Plus y EverDrive V1, V2, V2.5 y X5:** después de guardar en el juego, pulsa **RESET** y espera a que vuelva el menú antes de apagar. Es entonces cuando la partida va a la tarjeta. En el **V3** y el **X7** puedes apagar: el menú guarda la partida cuando enciendes de nuevo.
 
 ---
 
 ## 🔄 Actualizar a una versión nueva del menú
 
 En la parte de arriba de la página aparecen la versión actual del menú y la que está en tu tarjeta. Elige el mismo cartucho y la misma forma de instalar, deja **Mantener** y graba. Cambia el menú y copia solo lo que falte.
+
+## 🎮 Poner o quitar juegos después
+
+Después de grabar o renombrar con la página, los juegos nuevos aparecen solos: el menú lee la tarjeta una vez al encender. ¿Pusiste o quitaste juegos sin usar la página? En la consola, elige *Opciones → EverDrive → Leer la tarjeta de nuevo*.
 
 ## ↩️ Volver al menú antiguo
 

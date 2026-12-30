@@ -111,13 +111,17 @@ No fim, **"O que faltou"** lista os jogos que ficaram sem alguma mídia.
 
 <p align="center"><img src="../github/site-5-gravar.png" width="640" alt="Gravar"></p>
 
-> 💾 **ED64 Plus e EverDrive V1 a V3, X5 e X7:** depois de salvar no jogo, aperte **RESET** e espere o menu voltar antes de desligar. É aí que o save vai para o cartão.
+> 💾 **ED64 Plus e EverDrive V1, V2, V2.5 e X5:** depois de salvar no jogo, aperte **RESET** e espere o menu voltar antes de desligar. É aí que o save vai para o cartão. No **V3** e no **X7**, pode desligar: o menu guarda o save quando você liga de novo.
 
 ---
 
 ## 🔄 Atualizar para uma versão nova do menu
 
 No alto da página aparecem a versão atual do menu e a que está no seu cartão. Escolha o mesmo cartucho e o mesmo jeito de instalar, deixe **Manter** e grave. Ela troca o menu e copia só o que estiver faltando.
+
+## 🎮 Pôr ou tirar jogos depois
+
+Depois de gravar ou renomear pela página, os jogos novos aparecem sozinhos: o menu lê o cartão uma vez ao ligar. Pôs ou tirou jogos sem usar a página? No console, escolha *Opções → EverDrive → Ler o cartão de novo*.
 
 ## ↩️ Voltar ao menu antigo
 

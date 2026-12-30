@@ -4,9 +4,21 @@
 
 Todo lo que cambió en el **menú** (`n64drive.z64`), en la **página** y en el **conversor de PC**, de la versión más nueva a la más antigua.
 
+- [Menú — 1.1](#menú--11)
 - [Menú — 1.0](#menú--10)
 - [Menú — antes de la 1.0 (versiones 0.x)](#menú--antes-de-la-10-versiones-0x)
 - [Página y conversor de PC](#página-y-conversor-de-pc)
+
+---
+
+## Menú — 1.1
+
+- **SummerCart64**: corregido un caso en el que un fallo de lectura de la tarjeta impedía abrir los juegos.
+- **V3 y X7**: el guardado ya no depende del RESET. Si apagas después de guardar, la batería del cartucho conserva la partida, y el menú la lleva a la tarjeta cuando enciendes de nuevo. Vale para EEPROM, SRAM y FlashRAM.
+- **X5 y X7**: corregida la prueba del guardado, que nunca pasaba e impedía guardar las partidas.
+- **¿Un juego no se abrió?** La pantalla ahora dice el motivo y muestra un código.
+- **Se abre más rápido**: *Leer al encender* ahora viene en **No**. El menú lee la tarjeta una vez, guarda la lista de juegos y se abre con ella. Quien ya había elegido un valor lo conserva. ¿Pusiste juegos sin usar la página? *Opciones → EverDrive → Leer la tarjeta de nuevo*.
+- Poner o quitar un emulador de la tarjeta también hace que el menú la lea de nuevo.
 
 ---
 
@@ -67,6 +79,10 @@ Del 24 al 25 de diciembre de 2026.
 ---
 
 ## Página y conversor de PC
+
+### 1.1
+- **Los juegos nuevos aparecen solos**: después de grabar o renombrar con la página, el menú lee la tarjeta una vez.
+- Las opciones siguen el menú 1.1, con *Leer al encender* en **No**.
 
 ### 1.0
 - **El menú viene de este repositorio**: la página descarga siempre la versión actual y comprueba el archivo antes de grabar.

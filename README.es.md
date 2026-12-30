@@ -10,7 +10,7 @@ Un menú nuevo para el cartucho de tu **Nintendo 64**, por **Rodrigo Tadeu "Cybe
 
 > 🎮 **Menú dentro del juego y trucos.** Mantén tres botones y se abre una ventanita sobre el juego: continuar, activar trucos, reiniciar o volver al menú. [Cómo funciona](#️-menú-dentro-del-juego).
 
-**Versión actual:** menú **1.0** · [historial de versiones](CHANGELOG.es.md)
+**Versión actual:** menú **1.1** · [historial de versiones](CHANGELOG.es.md)
 
 > [!CAUTION]
 > ### ⚠️ Haz antes una copia de la tarjeta
@@ -20,7 +20,7 @@ Un menú nuevo para el cartucho de tu **Nintendo 64**, por **Rodrigo Tadeu "Cybe
 
 ## 🔌 En qué cartuchos funciona
 
-| Cartucho | Menú 1.0 |
+| Cartucho | Menú 1.1 |
 |---|---|
 | **ED64 Plus** (el rojo) | ✅ Compatible |
 | **EverDrive 64 V1, V2, V2.5 y V3** | ✅ Compatible |
@@ -28,7 +28,7 @@ Un menú nuevo para el cartucho de tu **Nintendo 64**, por **Rodrigo Tadeu "Cybe
 | **EverDrive 64 PRO** | ✅ Compatible |
 | **SummerCart64** | ✅ Compatible |
 
-> ⚠️ **X5 y X7: el guardado puede no funcionar.** El menú prueba la placa al encender y avisa antes de abrir el juego.
+> 💾 **X5 y X7:** el menú prueba el guardado de la placa al encender. Si no pasa la prueba, avisa antes de abrir el juego.
 
 El menú descubre solo qué cartucho es y **solo muestra lo que ese cartucho tiene**.
 
@@ -109,7 +109,9 @@ Las capturas están en portugués; el menú tiene 6 idiomas.
 
 ¿Prefieres hacerlo a mano? Descarga el zip de tu cartucho en la [página de versiones](../../releases) y sigue el [manual de cada cartucho](docs/CART.es.md).
 
-> 💾 **ED64 Plus y EverDrive V1 a V3, X5 y X7: pulsa RESET antes de apagar.** Después de guardar en el juego, pulsa RESET y espera a que vuelva el menú. En ese momento la partida va a la tarjeta. Si apagas directamente, se pierde lo guardado en esa sesión; lo anterior se conserva.
+> 💾 **ED64 Plus y EverDrive V1, V2, V2.5 y X5: pulsa RESET antes de apagar.** Después de guardar en el juego, pulsa RESET y espera a que vuelva el menú. En ese momento la partida va a la tarjeta. Si apagas directamente, se pierde lo guardado en esa sesión; lo anterior se conserva.
+>
+> **V3 y X7:** puedes apagar después de guardar. La batería del cartucho conserva la partida, y esta va a la tarjeta cuando enciendes de nuevo: el menú avisa de que se guardó. La primera vez, comprueba ese aviso con una partida que no te importe perder. Si el menú dice que la batería no aguantó, usa RESET.
 
 ---
 
@@ -300,8 +302,8 @@ Haz clic en cada sección para abrirla. Todo se guarda solo en la tarjeta (`.n64
 |---|---|
 | **Información del cartucho** · **Recursos** | El modelo de la placa y lo que tiene. |
 | **Información de la tarjeta** | Formato, tamaño, espacio libre, juegos, portadas y capturas. |
-| **Leer la tarjeta de nuevo** | Vuelve a leer la lista de juegos. |
-| **Leer al encender** | Sí · Solo nuevos · No. |
+| **Leer la tarjeta de nuevo** | Vuelve a leer la lista de juegos. Úsalo cuando pongas o quites juegos sin la página. |
+| **Leer al encender** | Sí · Solo nuevos · **No** (por defecto). Con No, la consola usa la lista guardada. *Solo nuevos* mira solo la raíz de la tarjeta. |
 | **Fecha y hora** | Solo con reloj en el cartucho. |
 | **Probar cartucho y tarjeta** | Dice qué está bien y qué merece atención. |
 | **Guardar diagnóstico en tarjeta** | Crea `.n64/config/n64diag.txt`, para enviarlo al pedir ayuda. |
@@ -408,7 +410,7 @@ github/      las imágenes de esta página
 
 ---
 
-## ❓ Lo que la 1.0 no tiene
+## ❓ Lo que el menú no tiene
 
 - Wi-Fi, Bluetooth y Homebrew: los cartuchos de la lista no tienen radio.
 - Save state (congelar el juego en cualquier punto).

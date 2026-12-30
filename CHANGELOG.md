@@ -4,9 +4,21 @@
 
 Everything that changed in the **menu** (`n64drive.z64`), the **web page** and the **PC converter**, newest first.
 
+- [Menu — 1.1](#menu--11)
 - [Menu — 1.0](#menu--10)
 - [Menu — before 1.0 (0.x versions)](#menu--before-10-0x-versions)
 - [Web page and PC converter](#web-page-and-pc-converter)
+
+---
+
+## Menu — 1.1
+
+- **SummerCart64**: fixed a case in which a card reading failure kept games from starting.
+- **V3 and X7**: saving no longer depends on RESET. If you turn off after saving, the cartridge battery holds the save, and the menu moves it to the card when you turn the console on again. Works for EEPROM, SRAM and FlashRAM.
+- **X5 and X7**: fixed the save test, which never passed and kept saves from being stored.
+- **A game did not start?** The screen now tells you why and shows a code.
+- **Opens faster**: *Read at power on* is now set to **No**. The menu reads the card once, saves the game list and opens with it. If you had already chosen a value, it stays. Added games without the page? *Options → EverDrive → Read the card again*.
+- Adding or removing an emulator on the card also makes the menu read the card again.
 
 ---
 
@@ -67,6 +79,10 @@ December 24 to 25, 2026.
 ---
 
 ## Web page and PC converter
+
+### 1.1
+- **New games show up by themselves**: after you write or rename through the page, the menu reads the card once.
+- The options follow menu 1.1, with *Read at power on* set to **No**.
 
 ### 1.0
 - **The menu comes from this repository**: the page always downloads the current version and checks the file before writing.

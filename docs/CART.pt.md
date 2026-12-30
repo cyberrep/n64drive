@@ -44,16 +44,22 @@ Só quer esse arquivo? Está em [`boot/menus/`](../boot/menus), numa pasta por c
 
 ---
 
+> 🎮 **Pôs jogos novos no cartão pelo computador?** No console, escolha *Opções → EverDrive → Ler o cartão de novo*. O menu guarda a lista de jogos e abre com ela. Prefere que ele leia sempre? Mude *Ler ao ligar* para **Sim**.
+
+---
+
 ## 💾 Como o save funciona em cada um
 
 | Cartucho | Quando o save vai para o cartão |
 |---|---|
-| **ED64 Plus, V1 a V3, X5 e X7** | Quando você aperta **RESET** e o menu volta. **Nunca desligue direto depois de salvar.** |
+| **ED64 Plus, V1, V2, V2.5 e X5** | Quando você aperta **RESET** e o menu volta. **Nunca desligue direto depois de salvar.** |
+| **V3 e X7** | Quando você aperta RESET ou, se desligar direto, quando **liga de novo**: a bateria do cartucho segura o save até lá. |
 | **SummerCart64** | Sozinho, cerca de 1 segundo depois de o jogo salvar. |
 | **EverDrive 64 PRO** | A própria placa guarda. |
 
 - Os saves ficam em `.n64/saves/`, com a versão anterior guardada ao lado.
 - No menu, "SAVE GUARDADO" confirma que deu certo.
+- **V3 e X7:** na primeira vez, teste com um save que não faça falta: salve, desligue, ligue e veja se aparece "SAVE GUARDADO". Se a bateria estiver gasta, o menu avisa e mantém o save que já estava no cartão. Aí use o RESET.
 - **X5 e X7:** o menu testa a placa ao ligar e só guarda os tipos de save que ela provou. Veja em *Opções → EverDrive → Teste do save*. Se aparecer "Não" em tudo, não jogue nada que precise salvar.
 
 ---
@@ -64,6 +70,7 @@ Só quer esse arquivo? Está em [`boot/menus/`](../boot/menus), numa pasta por c
 |---|---|
 | A TV não mostra a imagem, ou ela treme | Aperte **L, R e Z juntos**: troca a resolução. |
 | Um jogo fica em tela preta | *Opções do jogo* (START na ficha): desligue *Menu e trapaças*. Se for um jogo modificado, tente *Chip (CIC)* e *Limpar a memória*. |
+| Um jogo não abre | A tela mostra o motivo e um código. Tire uma foto dela e mande nos [pedidos](../../../issues), com o modelo do cartucho. |
 | O jogo não salva | *Opções do jogo → Tipo de save*. |
 | A imagem é cortada nas beiras | *Opções → Aparência → Ligação*, ou *Console N64 → Ajuste de imagem*. |
 | O menu avisa que um arquivo está com defeito | Copie os saves para o computador, verifique o cartão nele e copie de novo o arquivo que o aviso mostra. |

@@ -111,13 +111,17 @@ At the end, **"What was missing"** lists the games left without some media.
 
 <p align="center"><img src="../github/site-5-gravar.png" width="640" alt="Write"></p>
 
-> 💾 **ED64 Plus and EverDrive V1 to V3, X5 and X7:** after saving in a game, press **RESET** and wait for the menu to come back before turning the console off. That is when the save goes to the card.
+> 💾 **ED64 Plus and EverDrive V1, V2, V2.5 and X5:** after saving in a game, press **RESET** and wait for the menu to come back before turning the console off. That is when the save goes to the card. On the **V3** and **X7** you can turn it off: the menu stores the save when you turn it on again.
 
 ---
 
 ## 🔄 Update to a new menu version
 
 The top of the page shows the current menu version and the one on your card. Choose the same cartridge and the same way to install, leave **Keep** on, and write. It replaces the menu and copies only what is missing.
+
+## 🎮 Add or remove games later
+
+After you write or rename through the page, new games show up by themselves: the menu reads the card once at power on. Added or removed games without the page? On the console, choose *Options → EverDrive → Read the card again*.
 
 ## ↩️ Go back to the old menu
 

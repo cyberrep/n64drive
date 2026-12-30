@@ -44,16 +44,22 @@ Just want that file? It is in [`boot/menus/`](../boot/menus), one folder per car
 
 ---
 
+> 🎮 **Added new games to the card on your computer?** On the console, choose *Options → EverDrive → Read the card again*. The menu keeps the game list and opens with it. Want it to read every time? Set *Read at power on* to **Yes**.
+
+---
+
 ## 💾 How saving works on each one
 
 | Cartridge | When the save goes to the card |
 |---|---|
-| **ED64 Plus, V1 to V3, X5 and X7** | When you press **RESET** and the menu comes back. **Never turn off right after saving.** |
+| **ED64 Plus, V1, V2, V2.5 and X5** | When you press **RESET** and the menu comes back. **Never turn off right after saving.** |
+| **V3 and X7** | When you press RESET or, if you just turn off, when you **turn it on again**: the cartridge battery holds the save until then. |
 | **SummerCart64** | By itself, about 1 second after the game saves. |
 | **EverDrive 64 PRO** | The board keeps it. |
 
 - Saves are kept in `.n64/saves/`, with the earlier version next to them.
 - In the menu, "GAME SAVED" confirms that it worked.
+- **V3 and X7:** the first time, test with a save you can afford to lose: save, turn off, turn on and check for "GAME SAVED". If the battery is worn out, the menu warns you and keeps the save already on the card. In that case, use RESET.
 - **X5 and X7:** the menu tests the board at power on and only keeps the save types it proved. See *Options → EverDrive → Save test*. If everything says "No", do not play anything that needs saving.
 
 ---
@@ -64,6 +70,7 @@ Just want that file? It is in [`boot/menus/`](../boot/menus), one folder per car
 |---|---|
 | No picture on the TV, or it flickers | Press **L, R and Z together**: it changes the resolution. |
 | A game stays on a black screen | *Game options* (START on the game page): turn off *Menu and cheats*. For a modified game, try *Chip (CIC)* and *Clear the memory*. |
+| A game does not start | The screen shows the reason and a code. Take a photo and send it in the [issues](../../../issues), with your cartridge model. |
 | The game does not save | *Game options → Save type*. |
 | The picture is cut at the edges | *Options → Appearance → Connection*, or *Console N64 → Picture adjustment*. |
 | The menu says a file is damaged | Copy your saves to the computer, check the card there and copy the file named in the warning again. |

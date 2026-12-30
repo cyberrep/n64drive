@@ -10,7 +10,7 @@ Um menu novo para o cartucho do seu **Nintendo 64**, por **Rodrigo Tadeu "CyberR
 
 > 🎮 **Menu dentro do jogo e trapaças.** Segure três botões e uma telinha abre por cima do jogo: continuar, ligar trapaças, resetar ou voltar ao menu. [Como funciona](#️-menu-dentro-do-jogo).
 
-**Versão atual:** menu **1.0** · [histórico de versões](CHANGELOG.pt.md)
+**Versão atual:** menu **1.1** · [histórico de versões](CHANGELOG.pt.md)
 
 > [!CAUTION]
 > ### ⚠️ Faça uma cópia do cartão antes
@@ -20,7 +20,7 @@ Um menu novo para o cartucho do seu **Nintendo 64**, por **Rodrigo Tadeu "CyberR
 
 ## 🔌 Em quais cartuchos funciona
 
-| Cartucho | Menu 1.0 |
+| Cartucho | Menu 1.1 |
 |---|---|
 | **ED64 Plus** (o vermelho) | ✅ Compatível |
 | **EverDrive 64 V1, V2, V2.5 e V3** | ✅ Compatível |
@@ -28,7 +28,7 @@ Um menu novo para o cartucho do seu **Nintendo 64**, por **Rodrigo Tadeu "CyberR
 | **EverDrive 64 PRO** | ✅ Compatível |
 | **SummerCart64** | ✅ Compatível |
 
-> ⚠️ **X5 e X7: o save pode não funcionar.** O menu testa a placa ao ligar e avisa antes de abrir o jogo.
+> 💾 **X5 e X7:** o menu testa o save da placa ao ligar. Se ela não passar no teste, ele avisa antes de abrir o jogo.
 
 O menu descobre sozinho qual é o cartucho e **só mostra o que ele tem**.
 
@@ -107,7 +107,9 @@ O menu descobre sozinho qual é o cartucho e **só mostra o que ele tem**.
 
 Prefere fazer à mão? Baixe o zip do seu cartucho na [página de versões](../../releases) e siga o [manual de cada cartucho](docs/CART.pt.md).
 
-> 💾 **ED64 Plus e EverDrive V1 a V3, X5 e X7: aperte RESET antes de desligar.** Depois de salvar no jogo, aperte RESET e espere o menu voltar. É nessa hora que o save vai para o cartão. Se desligar direto, o save daquela partida se perde; o de antes continua guardado.
+> 💾 **ED64 Plus e EverDrive V1, V2, V2.5 e X5: aperte RESET antes de desligar.** Depois de salvar no jogo, aperte RESET e espere o menu voltar. É nessa hora que o save vai para o cartão. Se desligar direto, o save daquela partida se perde; o de antes continua guardado.
+>
+> **V3 e X7:** pode desligar depois de salvar. A bateria do cartucho segura o save, e ele vai para o cartão quando você liga de novo: o menu mostra "SAVE GUARDADO". Na primeira vez, confira esse aviso com um save que não faça falta. Se o menu disser que a bateria não segurou, use o RESET.
 
 ---
 
@@ -298,8 +300,8 @@ Clique em cada seção para abrir. Tudo é gravado sozinho no cartão (`.n64/con
 |---|---|
 | **Informações do cartucho** · **Recursos** | O modelo da placa e o que ela tem. |
 | **Informações do cartão** | Formato, tamanho, espaço livre, jogos, capas e telas. |
-| **Ler o cartão de novo** | Relê a lista de jogos. |
-| **Ler ao ligar** | Sim · Só se houver novos · Não. |
+| **Ler o cartão de novo** | Relê a lista de jogos. Use quando puser ou tirar jogos do cartão sem a página. |
+| **Ler ao ligar** | Sim · Só se houver novos · **Não** (padrão). Em Não, o console usa a lista guardada. *Só se houver novos* olha só a raiz do cartão. |
 | **Data e hora** | Só com relógio no cartucho. |
 | **Testar o cartucho e o cartão** | Diz o que está bom e o que merece atenção. |
 | **Gravar o diagnóstico no cartão** | Cria `.n64/config/n64diag.txt`, para mandar num pedido de ajuda. |
@@ -406,7 +408,7 @@ github/      as telas desta página
 
 ---
 
-## ❓ O que a 1.0 não tem
+## ❓ O que o menu não tem
 
 - Wi-Fi, Bluetooth e Homebrew: os cartuchos da lista não têm rádio.
 - Save state (congelar o jogo em qualquer ponto).

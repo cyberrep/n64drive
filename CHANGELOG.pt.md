@@ -4,9 +4,21 @@
 
 Tudo o que mudou no **menu** (`n64drive.z64`), na **página** e no **conversor de PC**, da versão mais nova para a mais antiga.
 
+- [Menu — 1.1](#menu--11)
 - [Menu — 1.0](#menu--10)
 - [Menu — antes da 1.0 (versões 0.x)](#menu--antes-da-10-versões-0x)
 - [Página e conversor de PC](#página-e-conversor-de-pc)
+
+---
+
+## Menu — 1.1
+
+- **SummerCart64**: corrigido um caso em que uma falha de leitura do cartão impedia os jogos de abrir.
+- **V3 e X7**: o save não depende mais do RESET. Se você desligar depois de salvar, a bateria do cartucho segura o save, e o menu o leva para o cartão quando você liga de novo. Vale para EEPROM, SRAM e FlashRAM.
+- **X5 e X7**: corrigido o teste do save, que nunca passava e impedia os saves de serem guardados.
+- **O jogo não abriu?** A tela agora diz o motivo e mostra um código.
+- **Abre mais rápido**: *Ler ao ligar* agora vem em **Não**. O menu lê o cartão uma vez, guarda a lista de jogos e abre com ela. Quem já tinha escolhido um valor continua com ele. Pôs jogos sem usar a página? *Opções → EverDrive → Ler o cartão de novo*.
+- Pôr ou tirar um emulador do cartão também faz o menu ler o cartão de novo.
 
 ---
 
@@ -67,6 +79,10 @@ De 24 a 25 de dezembro de 2026.
 ---
 
 ## Página e conversor de PC
+
+### 1.1
+- **Jogos novos aparecem sozinhos**: depois de gravar ou renomear pela página, o menu lê o cartão uma vez.
+- As opções seguem o menu 1.1, com *Ler ao ligar* em **Não**.
 
 ### 1.0
 - **O menu vem deste repositório**: a página baixa sempre a versão atual e confere o arquivo antes de gravar.
