@@ -10,7 +10,7 @@ Un menú nuevo para el cartucho de tu **Nintendo 64**, por **Rodrigo Tadeu "Cybe
 
 > 🎮 **Menú dentro del juego y trucos.** Mantén tres botones y se abre una ventanita sobre el juego: continuar, activar trucos, reiniciar o volver al menú. [Cómo funciona](#️-menú-dentro-del-juego).
 
-**Versión actual:** menú **1.1** · [historial de versiones](CHANGELOG.es.md)
+**Versión actual:** menú **1.2** · [historial de versiones](CHANGELOG.es.md)
 
 > [!CAUTION]
 > ### ⚠️ Haz antes una copia de la tarjeta
@@ -20,7 +20,7 @@ Un menú nuevo para el cartucho de tu **Nintendo 64**, por **Rodrigo Tadeu "Cybe
 
 ## 🔌 En qué cartuchos funciona
 
-| Cartucho | Menú 1.1 |
+| Cartucho | Menú 1.2 |
 |---|---|
 | **ED64 Plus** (el rojo) | ✅ Compatible |
 | **EverDrive 64 V1, V2, V2.5 y V3** | ✅ Compatible |
@@ -42,7 +42,7 @@ El menú descubre solo qué cartucho es y **solo muestra lo que ese cartucho tie
 | 📺 **Hecho para tu TV** | Dices cómo está conectada la N64 (TV de tubo, LCD por cable AV o RGB con escalador) y el menú ajusta resolución, borde y colores. 480i o 240p en cualquier consola. |
 | 🎮 **Menú dentro del juego** | Continuar, trucos, reiniciar y volver al menú, sin salir del juego. |
 | 🃏 **Trucos** | Un paquete listo, con hasta 100 por juego, y la pantalla para crear los tuyos con códigos de GameShark. |
-| 🩹 **Traducciones y juegos modificados** | Parches `.ips`, `.aps`, `.bps`, `.ups` y `.xdelta` aplicados al abrir. El juego de la tarjeta no cambia. |
+| 🩹 **Traducciones y juegos modificados** | Parches `.ips`, `.aps`, `.bps`, `.ups` y `.xdelta` aplicados al abrir. Elige entre los de la carpeta del juego, o guarda el juego ya parcheado en un archivo nuevo. El original no cambia. |
 | 💾 **Partidas** | Gestor de partidas y del Controller Pak, con la versión anterior guardada. |
 | ⭐ **Favoritos, Recientes y Estadísticas** | Ranking de los más jugados y contador de partidas. |
 | 🔎 **Filtro y orden** | Filtra por género y país; ordena por nombre, año, género, productora o más jugados. |
@@ -169,8 +169,23 @@ El paquete `cheats.pak` trae trucos de la colección de [Libretro](https://githu
 | **Tipo de partida** | Si el juego no guarda, elige el correcto. |
 | **TV del juego** | NTSC, PAL o PAL-M. |
 | **Menú y trucos** | Apágalo si el juego se cuelga con ellos. |
-| **Parche** | Usa o no el archivo `.ips`, `.aps`, `.bps`, `.ups` o `.xdelta` junto al juego, con el mismo nombre. |
+| **Parche** | Usa o no un parche. **A** abre la lista de los que están en la carpeta del juego. |
 | **Chip (CIC)** y **Limpiar la memoria** | Para un juego que se queda en pantalla negra. Lo normal es dejarlos en automático. |
+
+### Parches: elegir y guardar
+
+Pon el parche (`.ips`, `.aps`, `.bps`, `.ups` o `.xdelta`) en la misma carpeta del juego, con cualquier nombre. En la opción **Parche**, pulsa **A** para ver la lista:
+
+| Botón | Qué hace |
+|---|---|
+| **A** | Elige el parche. La elección queda guardada. |
+| **START** | Juega con él. El archivo del juego no cambia. |
+| **Z** | Guarda el juego ya parcheado en un `.z64` nuevo, en la misma carpeta. |
+
+- Si no eliges nada, el menú usa el parche que tiene el mismo nombre que el juego, si lo hay.
+- Guardar un juego grande puede tardar varios minutos. No apagues antes de que termine. Después, **apaga y enciende la consola**: el juego nuevo aparece en la lista.
+- El juego original y el parche no cambian. Después de probar el juego nuevo, puedes borrar el parche.
+- El juego nuevo empieza con **su propia partida**, sin el progreso del original.
 
 > El `.xdelta` debe crearse sin compresión extra (`xdelta3 -S none`). Con `.bps` y `.xdelta`, el juego original y el corregido, juntos, tienen que caber en 64 MB.
 
@@ -394,7 +409,7 @@ Juego (USA).z64          tus juegos (.z64, .v64 o .n64), en la raíz o en carpet
 └── temp/                archivos temporales
 ```
 
-El menú solo escribe dentro de la carpeta `.n64`. En Mac y Linux, las carpetas que empiezan por punto quedan ocultas.
+El menú solo escribe dentro de la carpeta `.n64`. La única excepción es el juego parcheado que decides guardar, que queda junto al original. En Mac y Linux, las carpetas que empiezan por punto quedan ocultas.
 
 ## 📦 Qué hay en este repositorio
 

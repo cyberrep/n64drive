@@ -4,10 +4,33 @@
 
 Everything that changed in the **menu** (`n64drive.z64`), the **web page** and the **PC converter**, newest first.
 
+- [Menu — 1.2](#menu--12)
 - [Menu — 1.1](#menu--11)
 - [Menu — 1.0](#menu--10)
 - [Menu — before 1.0 (0.x versions)](#menu--before-10-0x-versions)
 - [Web page and PC converter](#web-page-and-pc-converter)
+
+---
+
+## Menu — 1.2
+
+**Patches and game options**
+- **Choose the patch**: *Game options → Patch* lists every patch in the game's folder (`.ips`, `.aps`, `.bps`, `.ups` and `.xdelta`), whatever its name. No renaming needed, and your choice is remembered.
+- **Save the patched game**: in the same list, **Z** creates a new `.z64` file and verifies it. The original game is not changed, and the patch can be deleted afterwards. On the EverDrive 64 PRO, this has not been tested yet.
+
+**Saves**
+- **X7**: fixed saves being lost when the console was turned off without pressing RESET.
+- **X5 and X7**: saves the original menu kept in `ED64/gamedata` are picked up the first time the game is opened in N64DRIVE.
+- Fixed saving in four Japanese games that were treated as having no save: Akumajou Dracula Mokushiroku, Akumajou Dracula Mokushiroku Gaiden, Ganbare! Nippon! Olympics 2000 and 64 Oozumou 2.
+
+**Game loading**
+- **X7**: games start faster. On one X7, a 32 MB game took about 10 seconds. The original menu is still faster (under 4 seconds), and we will keep improving this.
+- **X5 and X7**: on some cartridges, part of any game larger than 8 MB landed in the wrong place in memory, and the menu reloaded everything slowly. It now detects this first and works around it.
+- **ED64 Plus, V1 to V3, X5, X7 and SummerCart64**: the menu reads larger pieces of the card at a time, so it waits for the card less. If a read fails, it tries the fast path again before using the slow one.
+
+**When a game starts**
+- Video is reset before each game, to avoid some of them freezing at startup.
+- Consoles without an Expansion Pak: Donkey Kong 64, Majora's Mask and Dinosaur Planet now warn you before starting, instead of staying on a black screen.
 
 ---
 
@@ -79,6 +102,9 @@ December 24 to 25, 2026.
 ---
 
 ## Web page and PC converter
+
+### 1.2
+- **Rename** keeps the patch you chose in the menu.
 
 ### 1.1
 - **New games show up by themselves**: after you write or rename through the page, the menu reads the card once.

@@ -10,7 +10,7 @@ Um menu novo para o cartucho do seu **Nintendo 64**, por **Rodrigo Tadeu "CyberR
 
 > 🎮 **Menu dentro do jogo e trapaças.** Segure três botões e uma telinha abre por cima do jogo: continuar, ligar trapaças, resetar ou voltar ao menu. [Como funciona](#️-menu-dentro-do-jogo).
 
-**Versão atual:** menu **1.1** · [histórico de versões](CHANGELOG.pt.md)
+**Versão atual:** menu **1.2** · [histórico de versões](CHANGELOG.pt.md)
 
 > [!CAUTION]
 > ### ⚠️ Faça uma cópia do cartão antes
@@ -20,7 +20,7 @@ Um menu novo para o cartucho do seu **Nintendo 64**, por **Rodrigo Tadeu "CyberR
 
 ## 🔌 Em quais cartuchos funciona
 
-| Cartucho | Menu 1.1 |
+| Cartucho | Menu 1.2 |
 |---|---|
 | **ED64 Plus** (o vermelho) | ✅ Compatível |
 | **EverDrive 64 V1, V2, V2.5 e V3** | ✅ Compatível |
@@ -42,7 +42,7 @@ O menu descobre sozinho qual é o cartucho e **só mostra o que ele tem**.
 | 📺 **Feito para a sua TV** | Você diz como o N64 está ligado (TV de tubo, LCD no cabo AV ou RGB com escalador) e o menu acerta resolução, borda e cores. 480i ou 240p em qualquer console. |
 | 🎮 **Menu dentro do jogo** | Continuar, trapaças, resetar e voltar ao menu, sem sair do jogo. |
 | 🃏 **Trapaças** | Um pacote pronto, com até 100 por jogo, e a tela para criar as suas, com códigos do GameShark. |
-| 🩹 **Traduções e jogos modificados** | Correções `.ips`, `.aps`, `.bps`, `.ups` e `.xdelta` aplicadas na hora de abrir. O jogo no cartão não muda. |
+| 🩹 **Traduções e jogos modificados** | Correções `.ips`, `.aps`, `.bps`, `.ups` e `.xdelta` aplicadas na hora de abrir. Escolha entre as que estão na pasta do jogo, ou grave o jogo já corrigido num arquivo novo. O original não muda. |
 | 💾 **Saves** | Gerenciador de saves e do Controller Pak, com a versão anterior guardada. |
 | ⭐ **Favoritos, Recentes e Estatísticas** | Ranking dos mais jogados e contador de partidas. |
 | 🔎 **Filtro e ordenação** | Filtra por gênero e país; ordena por nome, ano, gênero, produtora ou mais jogados. |
@@ -167,8 +167,23 @@ O pacote `cheats.pak` traz trapaças da coleção do [Libretro](https://github.c
 | **Tipo de save** | Se o jogo não salva, escolha o certo. |
 | **TV do jogo** | NTSC, PAL ou PAL-M. |
 | **Menu e trapaças** | Desligue se o jogo travar com eles. |
-| **Correção** | Usa ou não o arquivo `.ips`, `.aps`, `.bps`, `.ups` ou `.xdelta` ao lado do jogo, com o mesmo nome. |
+| **Correção** | Usa ou não uma correção. **A** abre a lista das que estão na pasta do jogo. |
 | **Chip (CIC)** e **Limpar a memória** | Para jogo que fica em tela preta. O normal é deixar no automático. |
+
+### Correções: escolher e gravar
+
+Ponha a correção (`.ips`, `.aps`, `.bps`, `.ups` ou `.xdelta`) na mesma pasta do jogo, com qualquer nome. Na opção **Correção**, aperte **A** para ver a lista:
+
+| Botão | O que faz |
+|---|---|
+| **A** | Escolhe a correção. A escolha fica guardada. |
+| **START** | Joga com ela. O arquivo do jogo não muda. |
+| **Z** | Grava o jogo já corrigido num `.z64` novo, na mesma pasta. |
+
+- Sem escolher nada, o menu usa a correção que tem o mesmo nome do jogo, se houver.
+- Gravar um jogo grande pode levar alguns minutos. Não desligue antes do fim. Depois, **desligue e ligue o console**: o jogo novo aparece na lista.
+- O jogo original e a correção não mudam. Depois de testar o jogo novo, você pode apagar a correção.
+- O jogo novo começa com um **save próprio**, sem o progresso do original.
 
 > O `.xdelta` precisa ser feito sem compressão extra (`xdelta3 -S none`). Com `.bps` e `.xdelta`, o jogo original e o corrigido, juntos, têm de caber em 64 MB.
 
@@ -392,7 +407,7 @@ Jogo (USA).z64           os seus jogos (.z64, .v64 ou .n64), na raiz ou em pasta
 └── temp/                arquivos de passagem
 ```
 
-O menu só grava dentro da pasta `.n64`. No Mac e no Linux, pasta que começa com ponto fica escondida.
+O menu só grava dentro da pasta `.n64`. A única exceção é o jogo corrigido que você manda gravar, que fica ao lado do original. No Mac e no Linux, pasta que começa com ponto fica escondida.
 
 ## 📦 O que tem neste repositório
 

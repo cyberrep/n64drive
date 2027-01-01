@@ -4,10 +4,33 @@
 
 Todo lo que cambió en el **menú** (`n64drive.z64`), en la **página** y en el **conversor de PC**, de la versión más nueva a la más antigua.
 
+- [Menú — 1.2](#menú--12)
 - [Menú — 1.1](#menú--11)
 - [Menú — 1.0](#menú--10)
 - [Menú — antes de la 1.0 (versiones 0.x)](#menú--antes-de-la-10-versiones-0x)
 - [Página y conversor de PC](#página-y-conversor-de-pc)
+
+---
+
+## Menú — 1.2
+
+**Parches y opciones del juego**
+- **Elige el parche**: *Opciones del juego → Parche* muestra todos los de la carpeta del juego (`.ips`, `.aps`, `.bps`, `.ups` y `.xdelta`), con cualquier nombre. No hace falta renombrar nada, y la elección queda guardada.
+- **Guarda el juego ya parcheado**: en la misma lista, **Z** crea un archivo `.z64` nuevo y comprueba lo que grabó. El juego original no cambia, y el parche se puede borrar después. En el EverDrive 64 PRO, esto aún no se ha probado.
+
+**Guardados**
+- **X7**: corregido el guardado que se perdía al apagar la consola sin pulsar RESET.
+- **X5 y X7**: los guardados que el menú original dejó en `ED64/gamedata` se aprovechan la primera vez que el juego se abre en N64DRIVE.
+- Corregido el guardado de cuatro juegos japoneses que se trataban como juegos sin guardado: Akumajou Dracula Mokushiroku, Akumajou Dracula Mokushiroku Gaiden, Ganbare! Nippon! Olympics 2000 y 64 Oozumou 2.
+
+**Carga de los juegos**
+- **X7**: los juegos abren más rápido. En un X7, un juego de 32 MB tardó unos 10 segundos. El menú original sigue siendo más rápido (menos de 4 segundos), y vamos a seguir mejorando.
+- **X5 y X7**: en algunos cartuchos, parte de los juegos de más de 8 MB llegaba a un lugar equivocado de la memoria, y el menú volvía a cargar todo despacio. Ahora lo detecta antes y lo evita.
+- **ED64 Plus, V1 a V3, X5, X7 y SummerCart64**: el menú lee trozos más grandes de la tarjeta cada vez, para esperarla menos. Si una lectura falla, lo intenta otra vez por la vía rápida antes de usar la lenta.
+
+**Al abrir el juego**
+- El vídeo se reinicia antes de cada juego, para evitar que algunos se congelen al arrancar.
+- Consola sin Expansion Pak: Donkey Kong 64, Majora's Mask y Dinosaur Planet avisan antes de abrir, en vez de quedarse en la pantalla negra.
 
 ---
 
@@ -79,6 +102,9 @@ Del 24 al 25 de diciembre de 2026.
 ---
 
 ## Página y conversor de PC
+
+### 1.2
+- **Renombrar** mantiene el parche elegido en el menú.
 
 ### 1.1
 - **Los juegos nuevos aparecen solos**: después de grabar o renombrar con la página, el menú lee la tarjeta una vez.

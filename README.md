@@ -10,7 +10,7 @@ A new menu for your **Nintendo 64** flash cartridge, by **Rodrigo Tadeu "CyberRe
 
 > 🎮 **In-game menu and cheats.** Hold three buttons and a small window opens over the game: continue, turn cheats on, reset or go back to the menu. [How it works](#️-in-game-menu).
 
-**Current version:** menu **1.1** · [version history](CHANGELOG.md)
+**Current version:** menu **1.2** · [version history](CHANGELOG.md)
 
 > [!CAUTION]
 > ### ⚠️ Copy your card first
@@ -20,7 +20,7 @@ A new menu for your **Nintendo 64** flash cartridge, by **Rodrigo Tadeu "CyberRe
 
 ## 🔌 Which cartridges it works on
 
-| Cartridge | Menu 1.1 |
+| Cartridge | Menu 1.2 |
 |---|---|
 | **ED64 Plus** (the red one) | ✅ Compatible |
 | **EverDrive 64 V1, V2, V2.5 and V3** | ✅ Compatible |
@@ -42,7 +42,7 @@ The menu finds out which cartridge it is running on and **only shows what that c
 | 📺 **Made for your TV** | Tell it how the N64 is connected (CRT TV, LCD over AV cable or RGB with upscaler) and the menu sets the resolution, border and colors. 480i or 240p on any console. |
 | 🎮 **In-game menu** | Continue, cheats, reset and return to menu, without leaving the game. |
 | 🃏 **Cheats** | A ready-made pack with up to 100 per game, and a screen to write your own with GameShark codes. |
-| 🩹 **Translations and modified games** | `.ips`, `.aps`, `.bps`, `.ups` and `.xdelta` patches applied when the game starts. The game on the card does not change. |
+| 🩹 **Translations and modified games** | `.ips`, `.aps`, `.bps`, `.ups` and `.xdelta` patches applied when the game starts. Choose from those in the game's folder, or save the patched game as a new file. The original does not change. |
 | 💾 **Saves** | A manager for game saves and the Controller Pak, with the earlier version kept. |
 | ⭐ **Favorites, Recent and Statistics** | A most-played ranking and a play counter. |
 | 🔎 **Filter and sorting** | Filter by genre and country; sort by name, year, genre, publisher or most played. |
@@ -169,8 +169,23 @@ The `cheats.pak` pack brings cheats from the [Libretro](https://github.com/libre
 | **Save type** | If the game does not save, pick the right one. |
 | **Game TV mode** | NTSC, PAL or PAL-M. |
 | **Menu and cheats** | Turn off if the game freezes with them. |
-| **Patch** | Use or ignore the `.ips`, `.aps`, `.bps`, `.ups` or `.xdelta` file next to the game, with the same name. |
+| **Patch** | Use or ignore a patch. **A** opens the list of those in the game's folder. |
 | **Chip (CIC)** and **Clear the memory** | For a game stuck on a black screen. Normally leave them on automatic. |
+
+### Patches: choose and save
+
+Put the patch (`.ips`, `.aps`, `.bps`, `.ups` or `.xdelta`) in the same folder as the game, with any name. On the **Patch** option, press **A** to see the list:
+
+| Button | What it does |
+|---|---|
+| **A** | Chooses the patch. Your choice is remembered. |
+| **START** | Plays with it. The game file does not change. |
+| **Z** | Saves the patched game as a new `.z64`, in the same folder. |
+
+- If you choose nothing, the menu uses the patch with the same name as the game, if there is one.
+- Saving a large game can take several minutes. Do not turn the console off before it ends. Then **turn the console off and on**: the new game shows up in the list.
+- The original game and the patch do not change. Once you have tested the new game, you can delete the patch.
+- The new game starts with **its own save**, without the progress from the original.
 
 > `.xdelta` files must be made without extra compression (`xdelta3 -S none`). With `.bps` and `.xdelta`, the original and the patched game together must fit in 64 MB.
 
@@ -394,7 +409,7 @@ Game (USA).z64           your games (.z64, .v64 or .n64), in the root or in fold
 └── temp/                temporary files
 ```
 
-The menu only writes inside the `.n64` folder. On Mac and Linux, folders starting with a dot are hidden.
+The menu only writes inside the `.n64` folder. The one exception is a patched game you choose to save, which goes next to the original. On Mac and Linux, folders starting with a dot are hidden.
 
 ## 📦 What is in this repository
 

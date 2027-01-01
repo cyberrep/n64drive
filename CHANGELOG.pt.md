@@ -4,10 +4,33 @@
 
 Tudo o que mudou no **menu** (`n64drive.z64`), na **página** e no **conversor de PC**, da versão mais nova para a mais antiga.
 
+- [Menu — 1.2](#menu--12)
 - [Menu — 1.1](#menu--11)
 - [Menu — 1.0](#menu--10)
 - [Menu — antes da 1.0 (versões 0.x)](#menu--antes-da-10-versões-0x)
 - [Página e conversor de PC](#página-e-conversor-de-pc)
+
+---
+
+## Menu — 1.2
+
+**Correções e opções do jogo**
+- **Escolha a correção**: *Opções do jogo → Correção* mostra todas as da pasta do jogo (`.ips`, `.aps`, `.bps`, `.ups` e `.xdelta`), com qualquer nome. Não é preciso renomear nada, e a escolha fica gravada.
+- **Grave o jogo já corrigido**: na mesma lista, **Z** cria um arquivo `.z64` novo e confere o que gravou. O jogo original não muda, e a correção pode ser apagada depois. No EverDrive 64 PRO, isto ainda não foi testado.
+
+**Saves**
+- **X7**: corrigido o save que se perdia ao desligar o console sem apertar RESET.
+- **X5 e X7**: saves que o menu original guardou em `ED64/gamedata` são aproveitados na primeira vez que o jogo abre no N64DRIVE.
+- Corrigido o save de quatro jogos japoneses, antes tratados como jogos sem save: Akumajou Dracula Mokushiroku, Akumajou Dracula Mokushiroku Gaiden, Ganbare! Nippon! Olympics 2000 e 64 Oozumou 2.
+
+**Carregamento dos jogos**
+- **X7**: os jogos abrem mais rápido. Num X7, um jogo de 32 MB levou cerca de 10 segundos. O menu original ainda é mais rápido (menos de 4 segundos), e vamos continuar melhorando.
+- **X5 e X7**: em alguns cartuchos, parte dos jogos maiores que 8 MB chegava ao lugar errado da memória, e o menu recarregava tudo devagar. Agora ele descobre isso antes e contorna.
+- **ED64 Plus, V1 a V3, X5, X7 e SummerCart64**: o menu lê trechos maiores do cartão de cada vez, para esperar menos por ele. Se uma leitura falha, tenta de novo pelo caminho rápido antes de usar o lento.
+
+**Ao abrir o jogo**
+- O vídeo é reiniciado antes de cada jogo, para evitar travamentos na abertura de alguns deles.
+- Console sem Expansion Pak: Donkey Kong 64, Majora's Mask e Dinosaur Planet avisam antes de abrir, em vez de ficar na tela preta.
 
 ---
 
@@ -79,6 +102,9 @@ De 24 a 25 de dezembro de 2026.
 ---
 
 ## Página e conversor de PC
+
+### 1.2
+- **Renomear** mantém a correção escolhida no menu.
 
 ### 1.1
 - **Jogos novos aparecem sozinhos**: depois de gravar ou renomear pela página, o menu lê o cartão uma vez.
