@@ -37,8 +37,11 @@ Only do this if step 2 worked.
 | **EverDrive 64 V1, V2, V2.5, V3, X5 and X7** | `ED64/OS64.v64` |
 | **EverDrive 64 PRO** | `ed64/menu.n64` |
 | **SummerCart64** | `sc64menu.n64`, in the root |
+| **64drive** | `menu.bin`, in the root |
 
 Just want that file? It is in [`boot/menus/`](../boot/menus), one folder per cartridge. It is always the same menu, only with the name each cartridge looks for. If your card does not have that folder, check which cartridge you have. On a new card this is normal: the folder comes with the file.
+
+> 🧪 **64drive:** go straight to step 3. Keep the original `menu.bin` and copy ours.
 
 **To go back to the original menu:** delete the new file and give the old one its name back.
 
@@ -56,6 +59,7 @@ Just want that file? It is in [`boot/menus/`](../boot/menus), one folder per car
 | **V3 and X7** | When you press RESET or, if you just turn off, when you **turn it on again**: the cartridge battery holds the save until then. |
 | **SummerCart64** | By itself, about 1 second after the game saves. |
 | **EverDrive 64 PRO** | The board keeps it. |
+| **64drive** | The board stores it. It needs firmware 2.05, and the USB cable must be unplugged: while it is connected to a computer, the board does not store the save. |
 
 - Saves are kept in `.n64/saves/`, with the earlier version next to them.
 - In the menu, "GAME SAVED" confirms that it worked.
@@ -74,4 +78,4 @@ Just want that file? It is in [`boot/menus/`](../boot/menus), one folder per car
 | The game does not save | *Game options → Save type*. |
 | The picture is cut at the edges | *Options → Appearance → Connection*, or *Console N64 → Picture adjustment*. |
 | The menu says a file is damaged | Copy your saves to the computer, check the card there and copy the file named in the warning again. |
-| The screen froze | Note the game and what you did before, and send it with `.n64/config/n64diag.txt` (*Options → EverDrive → Save diagnostics to the card*). |
+| The screen froze | Note the game and what you did before, and send it with `.n64/logs/n64diag.txt` (*Options → EverDrive → Save diagnostics to the card*). |

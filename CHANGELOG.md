@@ -4,11 +4,49 @@
 
 Everything that changed in the **menu** (`n64drive.z64`), the **web page** and the **PC converter**, newest first.
 
+- [Menu — 1.3](#menu--13)
 - [Menu — 1.2](#menu--12)
 - [Menu — 1.1](#menu--11)
 - [Menu — 1.0](#menu--10)
 - [Menu — before 1.0 (0.x versions)](#menu--before-10-0x-versions)
 - [Web page and PC converter](#web-page-and-pc-converter)
+
+---
+
+## Menu — 1.3
+
+**New cartridge (beta)**
+- **64drive HW1 and HW2**: copy `menu.bin` to the root of the card. List, covers, settings, patches, cheats, in-game menu, and EEPROM, SRAM and FlashRAM saves. The board needs firmware 2.05 to keep the saves.
+
+> 🧪 The 64drive is beta: the menu has not run on a real board yet. Back up your card first and [tell us how it went](https://github.com/cyberrep/n64drive/issues).
+
+**Safer SD card (ED64 Plus, V1, V2, V2.5 and V3)**
+- Fixed a bug in 1.1 and 1.2 that could damage the card's file table when a read failed at the wrong moment. **Please update.**
+- New card reader: it checks every sector and repeats the ones that arrive wrong.
+
+**Game patches**
+- The menu recognizes the game and applies the right patch from `.n64/patches` by itself, whatever your game file is called. There is a ready-made folder in [`patches/`](https://github.com/cyberrep/n64drive/tree/main/patches), with the authors.
+- It also uses the patches in the original EverDrive menu's folders.
+- **WWF No Mercy** (V1 to V3 and ED64 Plus): automatic patch for the black screen. Experimental.
+
+**Saves**
+- Games with a save show a green floppy disk in the list and on the covers.
+- The GAME SAVED notice shows the game's cover.
+- Saves from alt64 and Altra64 in `ED64P/SDSAVE` are picked up the first time (except the 128 KB ones).
+- Right save type for 13 mods, prototypes and conversions.
+- A warning for the first release of WWF No Mercy (USA), which can erase its save because of a factory bug.
+
+**When a game starts**
+- The 5167 chip is recognized automatically, for some translations and converted 64DD games.
+- Less work on the card before each game.
+- **Fast game copy** (V1 to V3 and ED64 Plus): new option, off by default.
+
+**Other**
+- EverDrive 64 PRO: fixed a read that could freeze the board.
+- SummerCart64: voltage and temperature in *Cartridge information*.
+- EverDrive V2.5 shows its right name.
+- Logs in `.n64/logs`. They are only written when something goes wrong, and you can change that in *Diagnostics*.
+- *About → Thanks*: MrZekrom (X7 testing), Gamma (patch suggestions) and the authors of the patches.
 
 ---
 

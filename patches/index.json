@@ -1,0 +1,290 @@
+[
+ {
+  "game": "40 Winks (Europe, Prototype)",
+  "id": "ABA51D09",
+  "file": "40 Winks (Europe, Prototype)/ABA51D09.ips",
+  "to": "ABA51D09.ips",
+  "carts": [
+   "all"
+  ],
+  "optional": false,
+  "about": {
+   "en": "Color and 60 Hz on NTSC consoles",
+   "pt": "Cor e 60 Hz em console NTSC",
+   "es": "Color y 60 Hz en consola NTSC"
+  },
+  "author": "unknown (2009)",
+  "source": [
+   "https://krikzz.com/pub/support/everdrive-64/v2x-v3x/os-bin/"
+  ],
+  "size": 27,
+  "sha256": "38ca34ebd6386b7d63f3fe284c6798d937145f6a867ef40c5df623d8061e4a00"
+ },
+ {
+  "game": "Banjo-Tooie (USA)",
+  "id": "C2E9AA9A",
+  "file": "Banjo-Tooie (USA)/C2E9AA9A.aps",
+  "to": "ed64plus/C2E9AA9A.aps",
+  "carts": [
+   "ED64 Plus",
+   "EverDrive 64 V1"
+  ],
+  "optional": false,
+  "about": {
+   "en": "Runs without the original cartridge chip; SRAM save",
+   "pt": "Roda sem o chip do cartucho original; save em SRAM",
+   "es": "Funciona sin el chip del cartucho original; partida en SRAM"
+  },
+  "author": "LaC / Dextrose, X-Scale, Tooie, Azimer",
+  "source": [
+   "http://micro-64.com/database/patches.shtml",
+   "https://krikzz.com/pub/support/everdrive-64/v2x-v3x/os-bin/"
+  ],
+  "size": 121964,
+  "sha256": "472e75d223bbb94591e96b93212dc14f6bf9923dc316956b1ab7f2f883456e86"
+ },
+ {
+  "game": "Donkey Kong 64 (USA)",
+  "id": "EC58EABF",
+  "file": "Donkey Kong 64 (USA)/EC58EABF.aps",
+  "to": "ed64plus/EC58EABF.aps",
+  "carts": [
+   "ED64 Plus",
+   "EverDrive 64 V1"
+  ],
+  "optional": false,
+  "about": {
+   "en": "Runs without the original cartridge chip; SRAM save",
+   "pt": "Roda sem o chip do cartucho original; save em SRAM",
+   "es": "Funciona sin el chip del cartucho original; partida en SRAM"
+  },
+  "author": "LaC / Dextrose (2000)",
+  "source": [
+   "http://micro-64.com/database/patches.shtml"
+  ],
+  "size": 74656,
+  "sha256": "7ec44b4f51a253235d045f69a3015f26c60101669644be1db8ed604b38c1e0ca"
+ },
+ {
+  "game": "Donkey Kong 64 (Europe)",
+  "id": "11936D8C",
+  "file": "Donkey Kong 64 (Europe)/11936D8C.aps",
+  "to": "ed64plus/11936D8C.aps",
+  "carts": [
+   "ED64 Plus",
+   "EverDrive 64 V1"
+  ],
+  "optional": false,
+  "about": {
+   "en": "Runs without the original cartridge chip; SRAM save",
+   "pt": "Roda sem o chip do cartucho original; save em SRAM",
+   "es": "Funciona sin el chip del cartucho original; partida en SRAM"
+  },
+  "author": "LaC / Dextrose (2000)",
+  "source": [
+   "http://micro-64.com/database/patches.shtml"
+  ],
+  "size": 53626,
+  "sha256": "5b59e9210f03a6c8abf21e67f7271ecf7dfcea3d366f59cab9e55ff842c58dc2"
+ },
+ {
+  "game": "Jet Force Gemini (USA)",
+  "id": "8A6009B6",
+  "file": "Jet Force Gemini (USA)/8A6009B6.aps",
+  "to": "ed64plus/8A6009B6.aps",
+  "carts": [
+   "ED64 Plus",
+   "EverDrive 64 V1"
+  ],
+  "optional": false,
+  "about": {
+   "en": "Runs without the original cartridge chip; SRAM save",
+   "pt": "Roda sem o chip do cartucho original; save em SRAM",
+   "es": "Funciona sin el chip del cartucho original; partida en SRAM"
+  },
+  "author": "LaC / Dextrose (2000)",
+  "source": [
+   "http://micro-64.com/database/patches.shtml"
+  ],
+  "size": 62109,
+  "sha256": "82bcd67e020f43d69b4c9f5295d9c5e022b3df7d301000849e95dc3f2278f9a1"
+ },
+ {
+  "game": "Jet Force Gemini (Europe)",
+  "id": "68D7A1DE",
+  "file": "Jet Force Gemini (Europe)/68D7A1DE.aps",
+  "to": "ed64plus/68D7A1DE.aps",
+  "carts": [
+   "ED64 Plus",
+   "EverDrive 64 V1"
+  ],
+  "optional": false,
+  "about": {
+   "en": "Runs without the original cartridge chip; SRAM save",
+   "pt": "Roda sem o chip do cartucho original; save em SRAM",
+   "es": "Funciona sin el chip del cartucho original; partida en SRAM"
+  },
+  "author": "LaC / Dextrose (2000)",
+  "source": [
+   "http://micro-64.com/database/patches.shtml"
+  ],
+  "size": 62146,
+  "sha256": "619191361f1c60f50c069181a96315a7eefe94bac1f6609bde2bef8cc3704d6c"
+ },
+ {
+  "game": "Mini Racers (Prototype)",
+  "id": "21548CA9",
+  "file": "Mini Racers (Prototype)/21548CA9.ips",
+  "to": "21548CA9.ips",
+  "carts": [
+   "all"
+  ],
+  "optional": false,
+  "about": {
+   "en": "Fixes track 27 and car textures",
+   "pt": "Corrige a pista 27 e as texturas dos carros",
+   "es": "Corrige la pista 27 y las texturas de los coches"
+  },
+  "author": "Zoinkity",
+  "source": [
+   "http://micro-64.com/database/patches.shtml"
+  ],
+  "size": 9474,
+  "sha256": "76680587e5a0c0f02d794c158cc341648c5636dc9d159feabd7e2d0b1c3b57c0"
+ },
+ {
+  "game": "Star Wars Episode I - Racer (USA)",
+  "id": "72F70398",
+  "file": "Star Wars Episode I - Racer (USA)/72F70398.xdelta",
+  "to": "ed64plus/72F70398.xdelta",
+  "carts": [
+   "ED64 Plus",
+   "EverDrive 64 V1"
+  ],
+  "optional": false,
+  "about": {
+   "en": "Fixes the save. Use only the first two saves",
+   "pt": "Corrige o save. Use só os dois primeiros",
+   "es": "Corrige la partida. Usa solo las dos primeras"
+  },
+  "author": "Crazy Nation",
+  "source": [
+   "http://micro-64.com/database/patches.shtml"
+  ],
+  "size": 45185,
+  "sha256": "d8526355d73e9c076b8798054695d2f3c43eb121be6164a240f6963b73ab8ddd"
+ },
+ {
+  "game": "Star Wars Episode I - Racer (Europe)",
+  "id": "53ED2DC4",
+  "file": "Star Wars Episode I - Racer (Europe)/53ED2DC4.xdelta",
+  "to": "ed64plus/53ED2DC4.xdelta",
+  "carts": [
+   "ED64 Plus",
+   "EverDrive 64 V1"
+  ],
+  "optional": false,
+  "about": {
+   "en": "Fixes the save. Use only the first two saves",
+   "pt": "Corrige o save. Use só os dois primeiros",
+   "es": "Corrige la partida. Usa solo las dos primeras"
+  },
+  "author": "Iggy",
+  "source": [
+   "http://micro-64.com/database/patches.shtml"
+  ],
+  "size": 15645,
+  "sha256": "d38c2603cfb0dbd6965997010676bd7fbc1de629d97baded99543b92e09dc06e"
+ },
+ {
+  "game": "Airboarder 64 (Europe)",
+  "id": "27C425D0",
+  "file": "Airboarder 64 (Europe) - optional/27C425D0.ips",
+  "to": "27C425D0.ips",
+  "carts": [
+   "all"
+  ],
+  "optional": true,
+  "about": {
+   "en": "For playing the European version on an NTSC console",
+   "pt": "Para jogar a versão europeia num console NTSC",
+   "es": "Para jugar la versión europea en una consola NTSC"
+  },
+  "author": "unknown",
+  "source": [
+   "http://micro-64.com/database/patches.shtml"
+  ],
+  "size": 1378,
+  "sha256": "5fdedc32fe6f1d3a267589a3038ae7df23d7a1a353e5b7d6e8ab987ae0199156"
+ },
+ {
+  "game": "BattleTanx (USA)",
+  "id": "6AA4DDE7",
+  "file": "BattleTanx (USA) - optional/6AA4DDE7.ips",
+  "to": "6AA4DDE7.ips",
+  "carts": [
+   "all"
+  ],
+  "optional": true,
+  "about": {
+   "en": "Startup fix; adds a menu with 6 cheats",
+   "pt": "Corrige a abertura; traz um menu com 6 trapaças",
+   "es": "Corrige el arranque; añade un menú con 6 trucos"
+  },
+  "author": "Wildfire / Crazy Nation (1999)",
+  "source": [
+   "http://micro-64.com/database/patches.shtml"
+  ],
+  "size": 62282,
+  "sha256": "e776119f4d592d0857c4d80011d96aa708c148d5308ffbcc88346ce298d1842d"
+ },
+ {
+  "game": "Centre Court Tennis (Europe)",
+  "id": "DCCF2134",
+  "file": "Centre Court Tennis (Europe) - optional/DCCF2134.ips",
+  "to": "DCCF2134.ips",
+  "carts": [
+   "all"
+  ],
+  "optional": true,
+  "about": {
+   "en": "For playing the European version on an NTSC console",
+   "pt": "Para jogar a versão europeia num console NTSC",
+   "es": "Para jugar la versión europea en una consola NTSC"
+  },
+  "author": "Hotblack / Dextrose (1998)",
+  "source": [
+   "http://micro-64.com/database/patches.shtml"
+  ],
+  "size": 1816,
+  "sha256": "34a77179ab5fbf32b5c4bc3b0e965d83bad866b969de2e1c78e3294b6712f049"
+ },
+ {
+  "game": "Rakuga Kids (Europe)",
+  "id": "67D21868",
+  "file": "Rakuga Kids (Europe) - optional/67D21868.xdelta",
+  "to": "67D21868.xdelta",
+  "carts": [
+   "all"
+  ],
+  "optional": true,
+  "about": {
+   "en": "For playing the European version on an NTSC console",
+   "pt": "Para jogar a versão europeia num console NTSC",
+   "es": "Para jugar la versión europea en una consola NTSC"
+  },
+  "author": "Hotblack / Dextrose (1998), Micro-64",
+  "source": [
+   "http://micro-64.com/database/patches.shtml"
+  ],
+  "size": 479,
+  "sha256": "734851321e4eb993276c36692cabc6e64193124ea59208d4cc2dfbca7b26e94f"
+ },
+ {
+  "game": "",
+  "file": "LEIAME-README.txt",
+  "to": "LEIAME-README.txt",
+  "size": 3744,
+  "sha256": "81d2e44c8ddfda45bd4f20f761892fdcaf538dde8a678f423fe0b9df63b56d8b"
+ }
+]

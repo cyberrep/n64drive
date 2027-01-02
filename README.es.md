@@ -10,7 +10,7 @@ Un menú nuevo para el cartucho de tu **Nintendo 64**, por **Rodrigo Tadeu "Cybe
 
 > 🎮 **Menú dentro del juego y trucos.** Mantén tres botones y se abre una ventanita sobre el juego: continuar, activar trucos, reiniciar o volver al menú. [Cómo funciona](#️-menú-dentro-del-juego).
 
-**Versión actual:** menú **1.2** · [historial de versiones](CHANGELOG.es.md)
+**Versión actual:** menú **1.3** · [historial de versiones](CHANGELOG.es.md)
 
 > [!CAUTION]
 > ### ⚠️ Haz antes una copia de la tarjeta
@@ -20,13 +20,14 @@ Un menú nuevo para el cartucho de tu **Nintendo 64**, por **Rodrigo Tadeu "Cybe
 
 ## 🔌 En qué cartuchos funciona
 
-| Cartucho | Menú 1.2 |
+| Cartucho | Menú 1.3 |
 |---|---|
 | **ED64 Plus** (el rojo) | ✅ Compatible |
 | **EverDrive 64 V1, V2, V2.5 y V3** | ✅ Compatible |
 | **EverDrive 64 X5 y X7** | ✅ Compatible |
 | **EverDrive 64 PRO** | ✅ Compatible |
 | **SummerCart64** | ✅ Compatible |
+| **64drive** HW1 y HW2, con firmware 2.05 | 🧪 Nuevo: falta probarlo en una placa real |
 
 > 💾 **X5 y X7:** el menú prueba el guardado de la placa al encender. Si no pasa la prueba, avisa antes de abrir el juego.
 
@@ -170,6 +171,7 @@ El paquete `cheats.pak` trae trucos de la colección de [Libretro](https://githu
 | **TV del juego** | NTSC, PAL o PAL-M. |
 | **Menú y trucos** | Apágalo si el juego se cuelga con ellos. |
 | **Parche** | Usa o no un parche. **A** abre la lista de los que están en la carpeta del juego. |
+| **FlashRAM como SRAM** | Solo en el V1 a V3 y en el ED64 Plus, en juegos con partida FlashRAM. Automático lo enciende solo en WWF No Mercy. |
 | **Chip (CIC)** y **Limpiar la memoria** | Para un juego que se queda en pantalla negra. Lo normal es dejarlos en automático. |
 
 ### Parches: elegir y guardar
@@ -186,6 +188,7 @@ Pon el parche (`.ips`, `.aps`, `.bps`, `.ups` o `.xdelta`) en la misma carpeta d
 - Guardar un juego grande puede tardar varios minutos. No apagues antes de que termine. Después, **apaga y enciende la consola**: el juego nuevo aparece en la lista.
 - El juego original y el parche no cambian. Después de probar el juego nuevo, puedes borrar el parche.
 - El juego nuevo empieza con **su propia partida**, sin el progreso del original.
+- Hay una carpeta lista con parches de la comunidad, con sus autores, en [`patches/`](patches). Marca la opción en la [página](https://cyberrep.github.io/n64drive/), que pone cada uno en su sitio de la tarjeta: el menú reconoce el juego y usa el parche solo.
 
 > El `.xdelta` debe crearse sin compresión extra (`xdelta3 -S none`). Con `.bps` y `.xdelta`, el juego original y el corregido, juntos, tienen que caber en 64 MB.
 
@@ -321,11 +324,13 @@ Haz clic en cada sección para abrirla. Todo se guarda solo en la tarjeta (`.n64
 | **Leer al encender** | Sí · Solo nuevos · **No** (por defecto). Con No, la consola usa la lista guardada. *Solo nuevos* mira solo la raíz de la tarjeta. |
 | **Fecha y hora** | Solo con reloj en el cartucho. |
 | **Probar cartucho y tarjeta** | Dice qué está bien y qué merece atención. |
-| **Guardar diagnóstico en tarjeta** | Crea `.n64/config/n64diag.txt`, para enviarlo al pedir ayuda. |
+| **Guardar diagnóstico en tarjeta** | Crea `.n64/logs/n64diag.txt`, para enviarlo al pedir ayuda. |
 | **Juegos de otras consolas** | Mostrar · Ocultar. [Mira](#juegos-de-otras-consolas). |
 | **Corregir juego modificado** | Encendido · Apagado. Recalcula la suma de verificación de un juego modificado, que sin eso se queda en pantalla negra. |
 | **Menú** · **Volver al menú** | El [menú dentro del juego](#️-menú-dentro-del-juego). |
-| **RESET reabre el juego** | Solo en el SummerCart64. |
+| **Registro en la tarjeta** | Siempre · **Solo con error** (por defecto) · Nunca. Anota en `.n64/logs/n64log.txt` lo que pasó al abrir el juego. |
+| **Copia rápida del juego** | Solo en el V1 a V3 y en el ED64 Plus. Viene apagada. Si algún juego se congela con ella encendida, apágala. |
+| **RESET reabre el juego** | Solo en el SummerCart64 y en el 64drive. |
 | **Prueba del guardado** | Solo en el X5 y el X7. |
 | **Reloj en los juegos** · **Datos de la placa** | Solo en el EverDrive 64 PRO. |
 
@@ -406,6 +411,7 @@ Juego (USA).z64          tus juegos (.z64, .v64 o .n64), en la raíz o en carpet
 ├── saves/               partidas de los juegos y copias del Controller Pak
 ├── emu/                 emuladores (los pones tú, si quieres)
 ├── roms/                los datos extraídos de la consola
+├── logs/                registro y diagnóstico, para enviar al pedir ayuda
 └── temp/                archivos temporales
 ```
 
@@ -418,6 +424,7 @@ boot/        el menú (n64drive.z64), siempre la última versión
              menus/ tiene el archivo de cada cartucho, con su carpeta y su nombre
 media/       las 10 músicas del menú y el paquete de trucos
 gamelist/    las descripciones de los juegos en español, inglés y portugués
+patches/     parches de juegos hechos por la comunidad, con los créditos
 tools/       el conversor de PC (portadas, capturas, vídeos y músicas tuyas)
 docs/        la página y los manuales (página, cartuchos y conversor)
 github/      las imágenes de esta página
@@ -441,6 +448,7 @@ github/      las imágenes de esta página
 - **[Recalbox](https://github.com/recalbox/recalbox-gamelists)** y **[TheGamesDB](https://thegamesdb.net)** — las descripciones de los juegos, traducidas aquí al portugués y al español.
 - **[ares](https://github.com/ares-emulator/ares)** — la tabla de tipos de guardado.
 - **[JetBrains Mono](https://github.com/JetBrains/JetBrainsMono)** — las letras del menú en alta resolución.
+- **Gracias a** [MrZekrom](https://www.reddit.com/user/MrZekrom/), por las pruebas en el X7, y a **Gamma**, por las sugerencias de parches.
 
 **No** se incluyen juegos, BIOS ni emuladores.
 

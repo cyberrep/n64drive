@@ -10,7 +10,7 @@ Um menu novo para o cartucho do seu **Nintendo 64**, por **Rodrigo Tadeu "CyberR
 
 > 🎮 **Menu dentro do jogo e trapaças.** Segure três botões e uma telinha abre por cima do jogo: continuar, ligar trapaças, resetar ou voltar ao menu. [Como funciona](#️-menu-dentro-do-jogo).
 
-**Versão atual:** menu **1.2** · [histórico de versões](CHANGELOG.pt.md)
+**Versão atual:** menu **1.3** · [histórico de versões](CHANGELOG.pt.md)
 
 > [!CAUTION]
 > ### ⚠️ Faça uma cópia do cartão antes
@@ -20,13 +20,14 @@ Um menu novo para o cartucho do seu **Nintendo 64**, por **Rodrigo Tadeu "CyberR
 
 ## 🔌 Em quais cartuchos funciona
 
-| Cartucho | Menu 1.2 |
+| Cartucho | Menu 1.3 |
 |---|---|
 | **ED64 Plus** (o vermelho) | ✅ Compatível |
 | **EverDrive 64 V1, V2, V2.5 e V3** | ✅ Compatível |
 | **EverDrive 64 X5 e X7** | ✅ Compatível |
 | **EverDrive 64 PRO** | ✅ Compatível |
 | **SummerCart64** | ✅ Compatível |
+| **64drive** HW1 e HW2, com firmware 2.05 | 🧪 Novo: falta testar numa placa de verdade |
 
 > 💾 **X5 e X7:** o menu testa o save da placa ao ligar. Se ela não passar no teste, ele avisa antes de abrir o jogo.
 
@@ -168,6 +169,7 @@ O pacote `cheats.pak` traz trapaças da coleção do [Libretro](https://github.c
 | **TV do jogo** | NTSC, PAL ou PAL-M. |
 | **Menu e trapaças** | Desligue se o jogo travar com eles. |
 | **Correção** | Usa ou não uma correção. **A** abre a lista das que estão na pasta do jogo. |
+| **FlashRAM como SRAM** | Só no V1 a V3 e no ED64 Plus, em jogos com save FlashRAM. Automático liga só no WWF No Mercy. |
 | **Chip (CIC)** e **Limpar a memória** | Para jogo que fica em tela preta. O normal é deixar no automático. |
 
 ### Correções: escolher e gravar
@@ -184,6 +186,7 @@ Ponha a correção (`.ips`, `.aps`, `.bps`, `.ups` ou `.xdelta`) na mesma pasta 
 - Gravar um jogo grande pode levar alguns minutos. Não desligue antes do fim. Depois, **desligue e ligue o console**: o jogo novo aparece na lista.
 - O jogo original e a correção não mudam. Depois de testar o jogo novo, você pode apagar a correção.
 - O jogo novo começa com um **save próprio**, sem o progresso do original.
+- Há uma pasta pronta com correções da comunidade, com os autores, em [`patches/`](patches). Marque a opção na [página](https://cyberrep.github.io/n64drive/), que põe cada uma no lugar certo do cartão: o menu reconhece o jogo e usa a correção sozinho.
 
 > O `.xdelta` precisa ser feito sem compressão extra (`xdelta3 -S none`). Com `.bps` e `.xdelta`, o jogo original e o corrigido, juntos, têm de caber em 64 MB.
 
@@ -319,11 +322,13 @@ Clique em cada seção para abrir. Tudo é gravado sozinho no cartão (`.n64/con
 | **Ler ao ligar** | Sim · Só se houver novos · **Não** (padrão). Em Não, o console usa a lista guardada. *Só se houver novos* olha só a raiz do cartão. |
 | **Data e hora** | Só com relógio no cartucho. |
 | **Testar o cartucho e o cartão** | Diz o que está bom e o que merece atenção. |
-| **Gravar o diagnóstico no cartão** | Cria `.n64/config/n64diag.txt`, para mandar num pedido de ajuda. |
+| **Gravar o diagnóstico no cartão** | Cria `.n64/logs/n64diag.txt`, para mandar num pedido de ajuda. |
 | **Jogos de outros consoles** | Mostrar · Esconder. [Veja](#jogos-de-outros-consoles). |
 | **Corrigir jogo modificado** | Ligado · Desligado. Refaz a conta de verificação de um jogo modificado, que sem isso fica em tela preta. |
 | **Menu** · **Voltar ao menu** | O [menu dentro do jogo](#️-menu-dentro-do-jogo). |
-| **RESET reabre o jogo** | Só no SummerCart64. |
+| **Registro no cartão** | Sempre · **Só com erro** (padrão) · Nunca. Anota em `.n64/logs/n64log.txt` o que aconteceu ao abrir o jogo. |
+| **Cópia rápida do jogo** | Só no V1 a V3 e no ED64 Plus. Vem desligada. Se algum jogo travar com ela ligada, desligue. |
+| **RESET reabre o jogo** | Só no SummerCart64 e no 64drive. |
 | **Teste do save** | Só no X5 e no X7. |
 | **Relógio nos jogos** · **Dados da placa** | Só no EverDrive 64 PRO. |
 
@@ -404,6 +409,7 @@ Jogo (USA).z64           os seus jogos (.z64, .v64 ou .n64), na raiz ou em pasta
 ├── saves/               saves dos jogos e backups do Controller Pak
 ├── emu/                 emuladores (você põe, se quiser)
 ├── roms/                os dados extraídos do console
+├── logs/                registro e diagnóstico, para mandar num pedido de ajuda
 └── temp/                arquivos de passagem
 ```
 
@@ -416,6 +422,7 @@ boot/        o menu (n64drive.z64), sempre a última versão
              menus/ tem o arquivo de cada cartucho, com a pasta e o nome certos
 media/       as 10 músicas do menu e o pacote de trapaças
 gamelist/    as descrições dos jogos em português, inglês e espanhol
+patches/     correções de jogos feitas pela comunidade, com os créditos
 tools/       o conversor de PC (capas, telas, vídeos e músicas suas)
 docs/        a página e os manuais (página, cartuchos e conversor)
 github/      as telas desta página
@@ -439,6 +446,7 @@ github/      as telas desta página
 - **[Recalbox](https://github.com/recalbox/recalbox-gamelists)** e **[TheGamesDB](https://thegamesdb.net)** — as descrições dos jogos, traduzidas aqui para português e espanhol.
 - **[ares](https://github.com/ares-emulator/ares)** — a tabela de tipos de save.
 - **[JetBrains Mono](https://github.com/JetBrains/JetBrainsMono)** — as letras do menu em alta resolução.
+- **Obrigado a** [MrZekrom](https://www.reddit.com/user/MrZekrom/), pelos testes no X7, e **Gamma**, pelas sugestões de patches.
 
 Jogos, BIOS e emuladores **não** são fornecidos.
 

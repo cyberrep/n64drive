@@ -4,11 +4,49 @@
 
 Todo lo que cambió en el **menú** (`n64drive.z64`), en la **página** y en el **conversor de PC**, de la versión más nueva a la más antigua.
 
+- [Menú — 1.3](#menú--13)
 - [Menú — 1.2](#menú--12)
 - [Menú — 1.1](#menú--11)
 - [Menú — 1.0](#menú--10)
 - [Menú — antes de la 1.0 (versiones 0.x)](#menú--antes-de-la-10-versiones-0x)
 - [Página y conversor de PC](#página-y-conversor-de-pc)
+
+---
+
+## Menú — 1.3
+
+**Cartucho nuevo (beta)**
+- **64drive HW1 y HW2**: copia `menu.bin` a la raíz de la tarjeta. Lista, carátulas, configuración, parches, trucos, menú dentro del juego y guardados de EEPROM, SRAM y FlashRAM. Para conservar los guardados, la placa necesita el firmware 2.05.
+
+> 🧪 El 64drive es beta: el menú aún no ha funcionado en una placa real. Haz una copia de la tarjeta antes y [cuéntanos cómo fue](https://github.com/cyberrep/n64drive/issues).
+
+**Tarjeta más protegida (ED64 Plus, V1, V2, V2.5 y V3)**
+- Corregido un fallo de la 1.1 y la 1.2 que podía dañar la tabla de la tarjeta cuando una lectura fallaba en mal momento. **Actualiza.**
+- Lector de tarjeta nuevo: comprueba cada sector y repite lo que llegó mal.
+
+**Parches de juegos**
+- El menú reconoce el juego y usa solo el parche correcto de la carpeta `.n64/patches`, sea cual sea el nombre del archivo del juego. Hay una carpeta lista en [`patches/`](https://github.com/cyberrep/n64drive/tree/main/patches), con los autores.
+- También aprovecha los parches de las carpetas del menú original de EverDrive.
+- **WWF No Mercy** (V1 a V3 y ED64 Plus): parche automático para la pantalla negra. Experimental.
+
+**Guardados**
+- Los juegos con guardado muestran un disquete verde en la lista y en las carátulas.
+- El aviso de partida guardada muestra la carátula del juego.
+- Los guardados de alt64 y Altra64 en `ED64P/SDSAVE` se aprovechan la primera vez (menos los de 128 KB).
+- Tipo de guardado correcto en 13 juegos modificados, prototipos y conversiones.
+- Aviso en la primera versión de WWF No Mercy (USA), que puede borrar el guardado por un fallo de fábrica.
+
+**Al abrir el juego**
+- El chip 5167 se reconoce solo, para algunas traducciones y juegos de 64DD convertidos.
+- Menos trabajo en la tarjeta antes de cada juego.
+- **Copia rápida del juego** (V1 a V3 y ED64 Plus): opción nueva, apagada de fábrica.
+
+**Otros**
+- EverDrive 64 PRO: corregida una lectura que podía bloquear la placa.
+- SummerCart64: tensión y temperatura en *Información del cartucho*.
+- EverDrive V2.5 aparece con su nombre correcto.
+- Registros en `.n64/logs`. Solo se graban cuando algo sale mal, y se puede cambiar en *Diagnóstico*.
+- *Acerca de → Agradecimientos*: MrZekrom (pruebas en el X7), Gamma (sugerencias de parches) y los autores de los parches.
 
 ---
 

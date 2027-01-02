@@ -37,8 +37,11 @@ Hazlo solo si el paso 2 funcionó.
 | **EverDrive 64 V1, V2, V2.5, V3, X5 y X7** | `ED64/OS64.v64` |
 | **EverDrive 64 PRO** | `ed64/menu.n64` |
 | **SummerCart64** | `sc64menu.n64`, en la raíz |
+| **64drive** | `menu.bin`, en la raíz |
 
 ¿Solo quieres ese archivo? Está en [`boot/menus/`](../boot/menus), una carpeta por cartucho. Es siempre el mismo menú, solo con el nombre que busca cada cartucho. Si tu tarjeta no tiene esa carpeta, comprueba el modelo del cartucho. En una tarjeta nueva es normal: la carpeta viene incluida.
+
+> 🧪 **64drive:** ve directo al paso 3. Guarda el `menu.bin` original y copia el nuestro.
 
 **Para volver al menú original:** borra el archivo nuevo y devuélvele el nombre al antiguo.
 
@@ -56,6 +59,7 @@ Hazlo solo si el paso 2 funcionó.
 | **V3 y X7** | Cuando pulsas RESET o, si apagas directamente, cuando **enciendes de nuevo**: la batería del cartucho conserva la partida hasta entonces. |
 | **SummerCart64** | Solo, cerca de 1 segundo después de que el juego guarde. |
 | **EverDrive 64 PRO** | La guarda la propia placa. |
+| **64drive** | La propia placa la guarda. Necesita el firmware 2.05, y el cable USB tiene que estar desconectado: con él conectado al ordenador, la placa no guarda la partida. |
 
 - Las partidas están en `.n64/saves/`, con la versión anterior al lado.
 - En el menú, el aviso de partida guardada confirma que salió bien.
@@ -74,4 +78,4 @@ Hazlo solo si el paso 2 funcionó.
 | El juego no guarda | *Opciones del juego → Tipo de partida*. |
 | La imagen se corta en los bordes | *Opciones → Apariencia → Conexión*, o *Console N64 → Ajuste de imagen*. |
 | El menú avisa que un archivo está dañado | Copia las partidas al ordenador, comprueba la tarjeta allí y copia de nuevo el archivo que muestra el aviso. |
-| La pantalla se paró | Anota el juego y lo que hiciste antes, y envíalo con el `.n64/config/n64diag.txt` (*Opciones → EverDrive → Guardar diagnóstico en tarjeta*). |
+| La pantalla se paró | Anota el juego y lo que hiciste antes, y envíalo con el `.n64/logs/n64diag.txt` (*Opciones → EverDrive → Guardar diagnóstico en tarjeta*). |

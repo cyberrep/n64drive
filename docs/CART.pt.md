@@ -37,8 +37,11 @@ Só faça isto se o passo 2 funcionou.
 | **EverDrive 64 V1, V2, V2.5, V3, X5 e X7** | `ED64/OS64.v64` |
 | **EverDrive 64 PRO** | `ed64/menu.n64` |
 | **SummerCart64** | `sc64menu.n64`, na raiz |
+| **64drive** | `menu.bin`, na raiz |
 
 Só quer esse arquivo? Está em [`boot/menus/`](../boot/menus), numa pasta por cartucho. É sempre o mesmo menu, só com o nome que cada cartucho procura. Se o seu cartão não tem essa pasta, confira o modelo do cartucho. Num cartão novo é normal: a pasta vem junto.
+
+> 🧪 **64drive:** vá direto ao passo 3. Guarde o `menu.bin` original e copie o nosso.
 
 **Para voltar ao menu original:** apague o arquivo novo e devolva o nome do antigo.
 
@@ -56,6 +59,7 @@ Só quer esse arquivo? Está em [`boot/menus/`](../boot/menus), numa pasta por c
 | **V3 e X7** | Quando você aperta RESET ou, se desligar direto, quando **liga de novo**: a bateria do cartucho segura o save até lá. |
 | **SummerCart64** | Sozinho, cerca de 1 segundo depois de o jogo salvar. |
 | **EverDrive 64 PRO** | A própria placa guarda. |
+| **64drive** | A própria placa guarda. Precisa do firmware 2.05, e o cabo USB tem de ficar fora: com ele ligado ao computador, a placa não guarda o save. |
 
 - Os saves ficam em `.n64/saves/`, com a versão anterior guardada ao lado.
 - No menu, "SAVE GUARDADO" confirma que deu certo.
@@ -74,4 +78,4 @@ Só quer esse arquivo? Está em [`boot/menus/`](../boot/menus), numa pasta por c
 | O jogo não salva | *Opções do jogo → Tipo de save*. |
 | A imagem é cortada nas beiras | *Opções → Aparência → Ligação*, ou *Console N64 → Ajuste de imagem*. |
 | O menu avisa que um arquivo está com defeito | Copie os saves para o computador, verifique o cartão nele e copie de novo o arquivo que o aviso mostra. |
-| A tela parou | Anote o jogo e o que você fez antes, e mande com o `.n64/config/n64diag.txt` (*Opções → EverDrive → Gravar o diagnóstico no cartão*). |
+| A tela parou | Anote o jogo e o que você fez antes, e mande com o `.n64/logs/n64diag.txt` (*Opções → EverDrive → Gravar o diagnóstico no cartão*). |

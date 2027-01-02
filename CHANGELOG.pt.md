@@ -4,11 +4,49 @@
 
 Tudo o que mudou no **menu** (`n64drive.z64`), na **página** e no **conversor de PC**, da versão mais nova para a mais antiga.
 
+- [Menu — 1.3](#menu--13)
 - [Menu — 1.2](#menu--12)
 - [Menu — 1.1](#menu--11)
 - [Menu — 1.0](#menu--10)
 - [Menu — antes da 1.0 (versões 0.x)](#menu--antes-da-10-versões-0x)
 - [Página e conversor de PC](#página-e-conversor-de-pc)
+
+---
+
+## Menu — 1.3
+
+**Cartucho novo (beta)**
+- **64drive HW1 e HW2**: copie o `menu.bin` para a raiz do cartão. Lista, capas, configurações, correções, trapaças, menu dentro do jogo e saves de EEPROM, SRAM e FlashRAM. Para guardar os saves, o firmware da placa precisa ser o 2.05.
+
+> 🧪 O 64drive é beta: o menu ainda não rodou numa placa de verdade. Faça uma cópia do cartão antes e [conte como foi](https://github.com/cyberrep/n64drive/issues).
+
+**Cartão mais protegido (ED64 Plus, V1, V2, V2.5 e V3)**
+- Corrigido um defeito da 1.1 e da 1.2 que podia estragar a tabela do cartão quando uma leitura falhava na hora errada. **Atualize.**
+- Leitor de cartão novo: confere cada setor e repete o que veio errado.
+
+**Correções de jogos (patches)**
+- O menu reconhece o jogo e usa a correção certa da pasta `.n64/patches` sozinho, qualquer que seja o nome do arquivo do jogo. Há uma pasta pronta em [`patches/`](https://github.com/cyberrep/n64drive/tree/main/patches), com os autores.
+- Também aproveita as correções das pastas do menu original do EverDrive.
+- **WWF No Mercy** (V1 a V3 e ED64 Plus): correção automática para a tela preta. Experimental.
+
+**Saves**
+- Jogos com save mostram um disquete verde na lista e nas capas.
+- O aviso SAVE GUARDADO mostra a capa do jogo.
+- Saves do alt64 e do Altra64 em `ED64P/SDSAVE` são aproveitados na primeira vez (menos os de 128 KB).
+- Tipo de save certo em 13 jogos modificados, protótipos e conversões.
+- Aviso na primeira versão do WWF No Mercy (USA), que pode apagar o save por um defeito de fábrica.
+
+**Ao abrir o jogo**
+- O chip 5167 é reconhecido sozinho, para algumas traduções e jogos do 64DD convertidos.
+- Menos trabalho no cartão antes de cada jogo.
+- **Cópia rápida do jogo** (V1 a V3 e ED64 Plus): opção nova, desligada de fábrica.
+
+**Outros**
+- EverDrive 64 PRO: corrigida uma leitura que podia travar a placa.
+- SummerCart64: tensão e temperatura em *Informações do cartucho*.
+- EverDrive V2.5 aparece com o nome certo.
+- Registros em `.n64/logs`. Só gravam quando algo dá errado, e dá para mudar em *Diagnóstico*.
+- *Sobre → Agradecimentos*: MrZekrom (testes no X7), Gamma (sugestões de correções) e os autores das correções.
 
 ---
 

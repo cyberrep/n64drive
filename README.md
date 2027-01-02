@@ -10,7 +10,7 @@ A new menu for your **Nintendo 64** flash cartridge, by **Rodrigo Tadeu "CyberRe
 
 > 🎮 **In-game menu and cheats.** Hold three buttons and a small window opens over the game: continue, turn cheats on, reset or go back to the menu. [How it works](#️-in-game-menu).
 
-**Current version:** menu **1.2** · [version history](CHANGELOG.md)
+**Current version:** menu **1.3** · [version history](CHANGELOG.md)
 
 > [!CAUTION]
 > ### ⚠️ Copy your card first
@@ -20,13 +20,14 @@ A new menu for your **Nintendo 64** flash cartridge, by **Rodrigo Tadeu "CyberRe
 
 ## 🔌 Which cartridges it works on
 
-| Cartridge | Menu 1.2 |
+| Cartridge | Menu 1.3 |
 |---|---|
 | **ED64 Plus** (the red one) | ✅ Compatible |
 | **EverDrive 64 V1, V2, V2.5 and V3** | ✅ Compatible |
 | **EverDrive 64 X5 and X7** | ✅ Compatible |
 | **EverDrive 64 PRO** | ✅ Compatible |
 | **SummerCart64** | ✅ Compatible |
+| **64drive** HW1 and HW2, with firmware 2.05 | 🧪 New: not yet tested on a real board |
 
 > 💾 **X5 and X7:** the menu tests saving on the board at power on. If the board does not pass, it warns you before starting the game.
 
@@ -170,6 +171,7 @@ The `cheats.pak` pack brings cheats from the [Libretro](https://github.com/libre
 | **Game TV mode** | NTSC, PAL or PAL-M. |
 | **Menu and cheats** | Turn off if the game freezes with them. |
 | **Patch** | Use or ignore a patch. **A** opens the list of those in the game's folder. |
+| **FlashRAM as SRAM** | V1 to V3 and ED64 Plus only, in games with FlashRAM saves. Automatic turns it on only for WWF No Mercy. |
 | **Chip (CIC)** and **Clear the memory** | For a game stuck on a black screen. Normally leave them on automatic. |
 
 ### Patches: choose and save
@@ -186,6 +188,7 @@ Put the patch (`.ips`, `.aps`, `.bps`, `.ups` or `.xdelta`) in the same folder a
 - Saving a large game can take several minutes. Do not turn the console off before it ends. Then **turn the console off and on**: the new game shows up in the list.
 - The original game and the patch do not change. Once you have tested the new game, you can delete the patch.
 - The new game starts with **its own save**, without the progress from the original.
+- There is a ready-made folder of community patches, with their authors, in [`patches/`](patches). Tick the option on the [page](https://cyberrep.github.io/n64drive/), which puts each one in the right place on the card: the menu recognizes the game and uses the patch by itself.
 
 > `.xdelta` files must be made without extra compression (`xdelta3 -S none`). With `.bps` and `.xdelta`, the original and the patched game together must fit in 64 MB.
 
@@ -321,11 +324,13 @@ Click a section to open it. Everything is saved to the card automatically (`.n64
 | **Read at power on** | Yes · Only new · **No** (default). With No, the console uses the saved list. *Only new* checks only the root of the card. |
 | **Date and time** | Only with a clock on the cartridge. |
 | **Test the cartridge and card** | Says what is fine and what needs attention. |
-| **Save diagnostics to the card** | Creates `.n64/config/n64diag.txt`, to attach when asking for help. |
+| **Save diagnostics to the card** | Creates `.n64/logs/n64diag.txt`, to attach when asking for help. |
 | **Games for other consoles** | Show · Hide. [See below](#games-for-other-consoles). |
 | **Fix modified game** | On · Off. Recalculates the checksum of a modified game, which would otherwise stay on a black screen. |
 | **Menu** · **Return to menu** | The [in-game menu](#️-in-game-menu). |
-| **RESET reopens game** | SummerCart64 only. |
+| **Log on the card** | Always · **Only on errors** (default) · Never. Notes in `.n64/logs/n64log.txt` what happened when a game started. |
+| **Fast game copy** | V1 to V3 and ED64 Plus only. Off by default. If a game freezes with it on, turn it off. |
+| **RESET reopens game** | SummerCart64 and 64drive only. |
 | **Save test** | X5 and X7 only. |
 | **Clock in games** · **Board data** | EverDrive 64 PRO only. |
 
@@ -406,6 +411,7 @@ Game (USA).z64           your games (.z64, .v64 or .n64), in the root or in fold
 ├── saves/               game saves and Controller Pak backups
 ├── emu/                 emulators (you add them, if you want)
 ├── roms/                data extracted from the console
+├── logs/                log and diagnostics, to attach when asking for help
 └── temp/                temporary files
 ```
 
@@ -418,6 +424,7 @@ boot/        the menu (n64drive.z64), always the latest version
              menus/ has the file for each cartridge, in its own folder and name
 media/       the menu's 10 music tracks and the cheat pack
 gamelist/    game descriptions in English, Portuguese and Spanish
+patches/     game patches made by the community, with credits
 tools/       the PC converter (your own covers, screenshots, videos and music)
 docs/        the web page and the manuals (page, cartridges and converter)
 github/      the images on this page
@@ -441,6 +448,7 @@ github/      the images on this page
 - **[Recalbox](https://github.com/recalbox/recalbox-gamelists)** and **[TheGamesDB](https://thegamesdb.net)** — the game descriptions, translated here into Portuguese and Spanish.
 - **[ares](https://github.com/ares-emulator/ares)** — the save type table.
 - **[JetBrains Mono](https://github.com/JetBrains/JetBrainsMono)** — the menu's high-resolution lettering.
+- **Thanks to** [MrZekrom](https://www.reddit.com/user/MrZekrom/) for testing on the X7, and **Gamma** for the patch suggestions.
 
 Games, BIOS files and emulators are **not** provided.
 
