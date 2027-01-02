@@ -47,6 +47,32 @@ Just want that file? It is in [`boot/menus/`](../boot/menus), one folder per car
 
 ---
 
+## 🧪 DreamDrive64 (beta)
+
+On this one the menu is **inside the board's firmware**. `n64drive.z64` is not used, and steps 2 and 3 do not apply.
+
+> ⚠️ **This firmware has not run on a real DreamDrive64 yet.** If something goes wrong, the cartridge may not start until you write the original firmware back over USB. Keep the original first.
+
+1. Download the file for your console's region from [`firmware/dreamdrive64/`](../firmware/dreamdrive64): **NTSC** (Americas and Japan) or **PAL** (Europe and Australia). The wrong one will not start anything.
+2. With the cartridge **out of the console**, hold the board's **Boot** button and plug the USB cable into the computer. A drive called `RPI-RP2` appears.
+3. Keep the original firmware with [picotool](https://github.com/raspberrypi/picotool): `picotool save -a original.uf2`. Then repeat step 2. If you prefer, use the one the board's authors publish in [Releases](https://github.com/khill25/Dreamdrive64/releases).
+4. Copy the N64DRIVE `.uf2` to the `RPI-RP2` drive. The drive goes away by itself when it is done.
+5. Unplug the cable, insert the SD card and turn the console on.
+
+**To go back to the original firmware:** repeat steps 2 and 4 with the original file.
+
+| Should work | Does not work yet |
+|---|---|
+| `.z64`, `.v64` and `.n64` games | Patches and cheats |
+| EEPROM saves | FlashRAM and 128K SRAM saves |
+| Covers, options, favorites, recents and statistics | In-game menu, clock and going back to the menu with RESET |
+
+> ⚠️ **Do not rely on 32K SRAM saves yet.** They are written, but in a simulator of the board SRAM failed at the speed games normally use. Copy your saves first.
+
+Saves from the original firmware work too: copy `ddr_firmware/n64/eeprom/Game.z64.eep` to `.n64/saves/Game.eep`.
+
+---
+
 > 🎮 **Added new games to the card on your computer?** On the console, choose *Options → EverDrive → Read the card again*. The menu keeps the game list and opens with it. Want it to read every time? Set *Read at power on* to **Yes**.
 
 ---
@@ -60,6 +86,7 @@ Just want that file? It is in [`boot/menus/`](../boot/menus), one folder per car
 | **SummerCart64** | By itself, about 1 second after the game saves. |
 | **EverDrive 64 PRO** | The board keeps it. |
 | **64drive** | The board stores it. It needs firmware 2.05, and the USB cable must be unplugged: while it is connected to a computer, the board does not store the save. |
+| **DreamDrive64** | EEPROM: by itself, 1 second after the game saves, but never in the first 30 seconds. If you save early in a game, **leave the console on for at least 40 seconds**. SRAM: do not rely on it yet. |
 
 - Saves are kept in `.n64/saves/`, with the earlier version next to them.
 - In the menu, "GAME SAVED" confirms that it worked.

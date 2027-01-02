@@ -1,0 +1,105 @@
+N64DRIVE 1.3 NO DREAMDRIVE64 - FIRMWARE BETA
+
+Leia antes: este firmware foi testado só no computador. Nenhum DreamDrive64 de
+verdade o rodou ainda. Guarde o firmware original antes de trocar.
+
+1. Escolha o arquivo pela região do console: NTSC ou PAL. Com o errado o console
+   não abre nada.
+2. Com o cartucho FORA do console, segure o botão Boot da placa e ligue o cabo USB
+   no computador. Aparece um disco chamado RPI-RP2.
+3. Guarde o original. Há dois jeitos:
+   - com o programa picotool, da Raspberry Pi: picotool save -a original.uf2
+     (repita o passo 2 depois); ou
+   - baixe o firmware original em github.com/khill25/Dreamdrive64, em Releases.
+4. Copie o arquivo .uf2 do N64DRIVE para o disco RPI-RP2. Ele some sozinho quando
+   termina.
+5. Tire o cabo, ponha o cartão SD e ligue o console.
+Para voltar ao original: repita os passos 2 e 4 com o arquivo guardado.
+
+O menu vai dentro do firmware. O n64drive.z64 não é usado neste cartucho. Capas,
+configurações e saves ficam na pasta .n64 do cartão, como nos outros.
+Como saber qual está instalado: com o nosso, o menu mostra N64DRIVE no alto, e
+Opções > EverDrive > Informações do cartucho diz "N64DRIVE 1.0".
+Saves do firmware original: copie ddr_firmware/n64/eeprom/Jogo.z64.eep para
+.n64/saves/Jogo.eep, sem o ".z64" no meio.
+
+Deve funcionar: gravar no cartão, jogos .z64, .v64 e .n64 e save de EEPROM.
+Save de SRAM: não confie nele ainda. Num simulador da placa a SRAM falhou na
+velocidade normal dos jogos. Copie seus saves antes.
+Não funciona: FlashRAM, SRAM 128K, correções (patches), trapaças, menu dentro do
+jogo, relógio, e voltar ao menu pelo RESET.
+EEPROM: a placa grava no cartão um segundo depois de o jogo salvar, mas nunca nos
+primeiros 30 segundos. Se salvar no começo, deixe o console ligado por pelo menos 40
+segundos.
+O código deste firmware (GPL v3) está em n64drive-dreamdrive64-1.3-source.zip.
+
+------------------------------------------------------------------------------
+N64DRIVE 1.3 ON THE DREAMDRIVE64 - BETA FIRMWARE
+
+Read this first: this firmware has only been tested on a computer. No real
+DreamDrive64 has run it yet. Keep a copy of the original firmware before changing.
+
+1. Pick the file for your console's region: NTSC or PAL. The wrong one will not
+   start anything.
+2. With the cartridge OUT of the console, hold the board's Boot button and plug the
+   USB cable into the computer. A drive called RPI-RP2 appears.
+3. Keep the original. Two ways:
+   - with Raspberry Pi's picotool: picotool save -a original.uf2
+     (then repeat step 2); or
+   - download the original firmware from github.com/khill25/Dreamdrive64, Releases.
+4. Copy the N64DRIVE .uf2 file to the RPI-RP2 drive. The drive goes away by itself
+   when it is done.
+5. Unplug the cable, insert the SD card and turn the console on.
+To go back: repeat steps 2 and 4 with the file you kept.
+
+The menu is inside the firmware. n64drive.z64 is not used on this cartridge. Covers,
+settings and saves live in the card's .n64 folder, as on the others.
+How to tell which one is installed: ours shows N64DRIVE at the top, and Options >
+EverDrive > Cartridge information says "N64DRIVE 1.0".
+Saves from the original firmware: copy ddr_firmware/n64/eeprom/Game.z64.eep to
+.n64/saves/Game.eep, without the ".z64" in the middle.
+
+Should work: writing to the card, .z64, .v64 and .n64 games and EEPROM saves.
+SRAM saves: do not rely on them yet. In a simulator of the board, SRAM failed at the
+speed games normally use. Copy your saves first.
+Does not work: FlashRAM, 128K SRAM, patches, cheats, in-game menu, clock, and going
+back to the menu with RESET.
+EEPROM: the board writes to the card one second after the game saves, but never in
+the first 30 seconds. If you save early, leave the console on for at least 40 seconds.
+The source of this firmware (GPL v3) is in n64drive-dreamdrive64-1.3-source.zip.
+
+------------------------------------------------------------------------------
+N64DRIVE 1.3 EN EL DREAMDRIVE64 - FIRMWARE BETA
+
+Lee antes: este firmware solo se probó en el ordenador. Ningún DreamDrive64 real lo
+ha usado todavía. Guarda el firmware original antes de cambiarlo.
+
+1. Elige el archivo según la región de la consola: NTSC o PAL. Con el equivocado la
+   consola no abre nada.
+2. Con el cartucho FUERA de la consola, mantén pulsado el botón Boot de la placa y
+   conecta el cable USB al ordenador. Aparece un disco llamado RPI-RP2.
+3. Guarda el original. Hay dos maneras:
+   - con el programa picotool, de Raspberry Pi: picotool save -a original.uf2
+     (después repite el paso 2); o
+   - descarga el firmware original en github.com/khill25/Dreamdrive64, en Releases.
+4. Copia el archivo .uf2 de N64DRIVE al disco RPI-RP2. El disco desaparece solo al
+   terminar.
+5. Quita el cable, pon la tarjeta SD y enciende la consola.
+Para volver al original: repite los pasos 2 y 4 con el archivo guardado.
+
+El menú va dentro del firmware. n64drive.z64 no se usa en este cartucho. Carátulas,
+configuración y guardados quedan en la carpeta .n64 de la tarjeta, como en los demás.
+Cómo saber cuál está instalado: con el nuestro, el menú muestra N64DRIVE arriba, y
+Opciones > EverDrive > Información del cartucho dice "N64DRIVE 1.0".
+Guardados del firmware original: copia ddr_firmware/n64/eeprom/Juego.z64.eep a
+.n64/saves/Juego.eep, sin el ".z64" del medio.
+
+Debe funcionar: grabar en la tarjeta, juegos .z64, .v64 y .n64 y guardados de EEPROM.
+Guardados de SRAM: no confíes en ellos todavía. En un simulador de la placa, la SRAM
+falló a la velocidad normal de los juegos. Copia antes tus guardados.
+No funciona: FlashRAM, SRAM 128K, parches, trucos, menú dentro del juego, reloj, y
+volver al menú con RESET.
+EEPROM: la placa graba en la tarjeta un segundo después de que el juego guarda, pero
+nunca en los primeros 30 segundos. Si guardas al principio, deja la consola encendida
+al menos 40 segundos.
+El código de este firmware (GPL v3) está en n64drive-dreamdrive64-1.3-source.zip.

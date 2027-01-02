@@ -1,0 +1,14 @@
+{
+ "version": "1.0",
+ "source": "n64drive-dreamdrive64-1.3-source.zip",
+ "ntsc": {
+  "file": "firmware/dreamdrive64/n64drive-dreamdrive64-1.3-NTSC.uf2",
+  "size": 2709504,
+  "sha256": "7e8fc926348754226fd261d9f312e3061c032838559a4d4a77cf0404cbcb40e9"
+ },
+ "pal": {
+  "file": "firmware/dreamdrive64/n64drive-dreamdrive64-1.3-PAL.uf2",
+  "size": 2709504,
+  "sha256": "377593876730b4b5a69fff926ed8ef6a431d3876e28f454716798d42315cf3db"
+ }
+}

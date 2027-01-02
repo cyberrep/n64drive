@@ -189,6 +189,23 @@ Changes: merged into one file, indexed by cartridge code and revision; a short l
 
 The texts come from **TheGamesDB** (https://thegamesdb.net) and belong to their respective owners. The restrictions in [LICENSE.md](LICENSE.md) do not apply to this folder.
 
+## DreamDrive64 firmware (`firmware/dreamdrive64/`)
+
+Based on **Dreamdrive64 / PicoCart64** v1.1.0, by Kaili Hill, Konrad Beckmann and contributors (https://github.com/khill25/Dreamdrive64), changed by N64DRIVE. Its authors do not take part in N64DRIVE or endorse it.
+
+| Part | License |
+|---|---|
+| Dreamdrive64 / PicoCart64 | BSD 2-Clause |
+| SDIO driver, from ZuluSCSI | GPL v3 |
+| pico-joybus-comms | GPL v3 |
+| no-OS-FatFS | Apache 2.0 |
+| FatFs | FatFs license |
+| UltraCIC_C | MIT |
+| FreeRTOS | MIT |
+| pico-sdk | BSD 3-Clause |
+
+The firmware's complete source code, with our changes, is the `.zip` in [`firmware/dreamdrive64/`](firmware/dreamdrive64), and the license texts are in its `licencas/` folder. The firmware is distributed under the **GPL v3**. The restrictions in [LICENSE.md](LICENSE.md) do not apply to it. The N64DRIVE menu is a separate N64 program stored next to it, and stays under [LICENSE.md](LICENSE.md).
+
 ## PC converter
 
 It uses, without including them: **Python**, **Pillow**, **NumPy** and **FFmpeg**, each under its own license.

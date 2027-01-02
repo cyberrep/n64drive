@@ -28,6 +28,7 @@ A new menu for your **Nintendo 64** flash cartridge, by **Rodrigo Tadeu "CyberRe
 | **EverDrive 64 PRO** | ✅ Compatible |
 | **SummerCart64** | ✅ Compatible |
 | **64drive** HW1 and HW2, with firmware 2.05 | 🧪 New: not yet tested on a real board |
+| **DreamDrive64**, with our firmware | 🧪 New: not yet tested on a real board. [How to install](docs/CART.md#-dreamdrive64-beta) |
 
 > 💾 **X5 and X7:** the menu tests saving on the board at power on. If the board does not pass, it warns you before starting the game.
 
@@ -425,6 +426,7 @@ boot/        the menu (n64drive.z64), always the latest version
 media/       the menu's 10 music tracks and the cheat pack
 gamelist/    game descriptions in English, Portuguese and Spanish
 patches/     game patches made by the community, with credits
+firmware/    the firmware for the DreamDrive64 (beta), with its source code and licenses
 tools/       the PC converter (your own covers, screenshots, videos and music)
 docs/        the web page and the manuals (page, cartridges and converter)
 github/      the images on this page
@@ -446,6 +448,7 @@ github/      the images on this page
 - **[krikzz](https://github.com/krikzz/ed64-pro-pub)** — the EverDrives and the public EverDrive 64 PRO code.
 - **[Libretro](https://github.com/libretro)** — covers, screenshots, game details and the cheat collection.
 - **[Recalbox](https://github.com/recalbox/recalbox-gamelists)** and **[TheGamesDB](https://thegamesdb.net)** — the game descriptions, translated here into Portuguese and Spanish.
+- **[Dreamdrive64 / PicoCart64](https://github.com/khill25/Dreamdrive64)**, by Kaili Hill and Konrad Beckmann — the base of our firmware for the DreamDrive64.
 - **[ares](https://github.com/ares-emulator/ares)** — the save type table.
 - **[JetBrains Mono](https://github.com/JetBrains/JetBrainsMono)** — the menu's high-resolution lettering.
 - **Thanks to** [MrZekrom](https://www.reddit.com/user/MrZekrom/) for testing on the X7, and **Gamma** for the patch suggestions.

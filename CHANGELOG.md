@@ -15,10 +15,11 @@ Everything that changed in the **menu** (`n64drive.z64`), the **web page** and t
 
 ## Menu — 1.3
 
-**New cartridge (beta)**
+**New cartridges (beta)**
 - **64drive HW1 and HW2**: copy `menu.bin` to the root of the card. List, covers, settings, patches, cheats, in-game menu, and EEPROM, SRAM and FlashRAM saves. The board needs firmware 2.05 to keep the saves.
+- **DreamDrive64 (beta firmware)**: made by us on top of Kaili Hill's original, and it now writes to the card. N64DRIVE is inside it. Settings, recents, favorites and statistics are kept, and `.v64` and `.n64` games open. EEPROM saves go to the card; if you save early in a game, leave the console on for at least 40 seconds. SRAM saves are written too, but **do not rely on them yet**: in a simulator of the board, SRAM failed at the speed games normally use. Patches, cheats, the in-game menu and FlashRAM do not work on it. **No real board has run this firmware**: keep the original first. Its source code is in the firmware folder.
 
-> 🧪 The 64drive is beta: the menu has not run on a real board yet. Back up your card first and [tell us how it went](https://github.com/cyberrep/n64drive/issues).
+> 🧪 The 64drive and the DreamDrive64 are beta: neither has run on a real board yet. Back up your card first and [tell us how it went](https://github.com/cyberrep/n64drive/issues).
 
 **Safer SD card (ED64 Plus, V1, V2, V2.5 and V3)**
 - Fixed a bug in 1.1 and 1.2 that could damage the card's file table when a read failed at the wrong moment. **Please update.**

@@ -47,6 +47,32 @@ Hazlo solo si el paso 2 funcionó.
 
 ---
 
+## 🧪 DreamDrive64 (beta)
+
+En este el menú va **dentro del firmware de la placa**. `n64drive.z64` no se usa, y los pasos 2 y 3 no valen.
+
+> ⚠️ **Este firmware todavía no ha funcionado en un DreamDrive64 real.** Si algo sale mal, el cartucho puede no encender hasta que vuelvas a grabar el firmware original por USB. Guarda antes el original.
+
+1. Descarga el archivo de la región de tu consola, en [`firmware/dreamdrive64/`](../firmware/dreamdrive64): **NTSC** (América y Japón) o **PAL** (Europa y Australia). Con el equivocado, la consola no abre nada.
+2. Con el cartucho **fuera de la consola**, mantén pulsado el botón **Boot** de la placa y conecta el cable USB al ordenador. Aparece una unidad llamada `RPI-RP2`.
+3. Guarda el firmware original con [picotool](https://github.com/raspberrypi/picotool): `picotool save -a original.uf2`. Después repite el paso 2. Si prefieres, usa el que publican los autores de la placa en [Releases](https://github.com/khill25/Dreamdrive64/releases).
+4. Copia el `.uf2` de N64DRIVE a la unidad `RPI-RP2`. Al terminar, desaparece sola.
+5. Quita el cable, pon la tarjeta SD y enciende la consola.
+
+**Para volver al firmware original:** repite los pasos 2 y 4 con el archivo original.
+
+| Debe funcionar | Todavía no funciona |
+|---|---|
+| Juegos `.z64`, `.v64` y `.n64` | Parches y trucos |
+| Guardados de EEPROM | Guardados de FlashRAM y de SRAM 128K |
+| Portadas, opciones, favoritos, recientes y estadísticas | Menú dentro del juego, reloj y volver al menú con RESET |
+
+> ⚠️ **No confíes todavía en los guardados de SRAM de 32K.** Se graban, pero en un simulador de la placa la SRAM falló a la velocidad normal de los juegos. Copia antes tus guardados.
+
+Los guardados del firmware original también sirven: copia `ddr_firmware/n64/eeprom/Juego.z64.eep` a `.n64/saves/Juego.eep`.
+
+---
+
 > 🎮 **¿Pusiste juegos nuevos en la tarjeta desde el ordenador?** En la consola, elige *Opciones → EverDrive → Leer la tarjeta de nuevo*. El menú guarda la lista de juegos y se abre con ella. ¿Prefieres que la lea siempre? Pon *Leer al encender* en **Sí**.
 
 ---
@@ -60,6 +86,7 @@ Hazlo solo si el paso 2 funcionó.
 | **SummerCart64** | Solo, cerca de 1 segundo después de que el juego guarde. |
 | **EverDrive 64 PRO** | La guarda la propia placa. |
 | **64drive** | La propia placa la guarda. Necesita el firmware 2.05, y el cable USB tiene que estar desconectado: con él conectado al ordenador, la placa no guarda la partida. |
+| **DreamDrive64** | EEPROM: solo, 1 segundo después de que el juego guarda, pero nunca en los primeros 30 segundos. Si guardas al principio del juego, **deja la consola encendida al menos 40 segundos**. SRAM: no confíes todavía. |
 
 - Las partidas están en `.n64/saves/`, con la versión anterior al lado.
 - En el menú, el aviso de partida guardada confirma que salió bien.

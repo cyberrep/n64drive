@@ -32,13 +32,17 @@
 
 ### 1. Cartridge — which one you have and how to install
 
-Choose your cartridge: **ED64 Plus**, **EverDrive 64 V1 to V3**, **X5 and X7**, **PRO** or **SummerCart64**. Then, how to install:
+Choose your cartridge: **ED64 Plus**, **EverDrive 64 V1 to V3**, **X5 and X7**, **PRO**, **SummerCart64**, **64drive** or **DreamDrive64**. Then, how to install:
 
 | Choice | What it does |
 |---|---|
 | **Open as a ROM** | Puts `n64drive.z64` on the card. You open it from the menu you already use, as if it were a game. **Start here.** |
 | **Replace the menu** | N64DRIVE opens right at power-on. Do this only after it has opened fine as a ROM. |
 | **Don't copy the menu** | Only the covers, screenshots and game details. |
+
+**DreamDrive64 (beta):** here the page shows the steps to write the firmware over USB, with the buttons to download **NTSC** or **PAL**. On the card it only writes the covers, screenshots, game details and options.
+
+<p align="center"><img src="../github/site-8-dreamdrive64.png" width="640" alt="The DreamDrive64 screen"></p>
 
 ### 2. Card — choose the SD
 

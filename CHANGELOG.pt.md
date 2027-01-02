@@ -15,10 +15,11 @@ Tudo o que mudou no **menu** (`n64drive.z64`), na **página** e no **conversor d
 
 ## Menu — 1.3
 
-**Cartucho novo (beta)**
+**Cartuchos novos (beta)**
 - **64drive HW1 e HW2**: copie o `menu.bin` para a raiz do cartão. Lista, capas, configurações, correções, trapaças, menu dentro do jogo e saves de EEPROM, SRAM e FlashRAM. Para guardar os saves, o firmware da placa precisa ser o 2.05.
+- **DreamDrive64 (firmware beta)**: feito por nós sobre o original de Kaili Hill, e agora grava no cartão. O N64DRIVE vai dentro dele. Configurações, recentes, favoritos e estatísticas ficam guardados, e jogos `.v64` e `.n64` abrem. Saves de EEPROM vão para o cartão; quem salvar no começo do jogo deve deixar o console ligado por pelo menos 40 segundos. Saves de SRAM também são gravados, mas **não confie neles ainda**: num simulador da placa, a SRAM falhou na velocidade normal dos jogos. Correções, trapaças, menu dentro do jogo e FlashRAM não funcionam nele. **Nenhuma placa de verdade rodou este firmware**: guarde o original antes. O código dele está na pasta do firmware.
 
-> 🧪 O 64drive é beta: o menu ainda não rodou numa placa de verdade. Faça uma cópia do cartão antes e [conte como foi](https://github.com/cyberrep/n64drive/issues).
+> 🧪 O 64drive e o DreamDrive64 são beta: nenhum dos dois rodou ainda numa placa de verdade. Faça uma cópia do cartão antes e [conte como foi](https://github.com/cyberrep/n64drive/issues).
 
 **Cartão mais protegido (ED64 Plus, V1, V2, V2.5 e V3)**
 - Corrigido um defeito da 1.1 e da 1.2 que podia estragar a tabela do cartão quando uma leitura falhava na hora errada. **Atualize.**

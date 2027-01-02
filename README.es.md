@@ -28,6 +28,7 @@ Un menú nuevo para el cartucho de tu **Nintendo 64**, por **Rodrigo Tadeu "Cybe
 | **EverDrive 64 PRO** | ✅ Compatible |
 | **SummerCart64** | ✅ Compatible |
 | **64drive** HW1 y HW2, con firmware 2.05 | 🧪 Nuevo: falta probarlo en una placa real |
+| **DreamDrive64**, con nuestro firmware | 🧪 Nuevo: falta probarlo en una placa real. [Cómo instalar](docs/CART.es.md#-dreamdrive64-beta) |
 
 > 💾 **X5 y X7:** el menú prueba el guardado de la placa al encender. Si no pasa la prueba, avisa antes de abrir el juego.
 
@@ -425,6 +426,7 @@ boot/        el menú (n64drive.z64), siempre la última versión
 media/       las 10 músicas del menú y el paquete de trucos
 gamelist/    las descripciones de los juegos en español, inglés y portugués
 patches/     parches de juegos hechos por la comunidad, con los créditos
+firmware/    el firmware para el DreamDrive64 (beta), con su código y las licencias
 tools/       el conversor de PC (portadas, capturas, vídeos y músicas tuyas)
 docs/        la página y los manuales (página, cartuchos y conversor)
 github/      las imágenes de esta página
@@ -446,6 +448,7 @@ github/      las imágenes de esta página
 - **[krikzz](https://github.com/krikzz/ed64-pro-pub)** — los EverDrive y el código público del EverDrive 64 PRO.
 - **[Libretro](https://github.com/libretro)** — las portadas, las capturas, los datos de los juegos y la colección de trucos.
 - **[Recalbox](https://github.com/recalbox/recalbox-gamelists)** y **[TheGamesDB](https://thegamesdb.net)** — las descripciones de los juegos, traducidas aquí al portugués y al español.
+- **[Dreamdrive64 / PicoCart64](https://github.com/khill25/Dreamdrive64)**, de Kaili Hill y Konrad Beckmann — la base de nuestro firmware para el DreamDrive64.
 - **[ares](https://github.com/ares-emulator/ares)** — la tabla de tipos de guardado.
 - **[JetBrains Mono](https://github.com/JetBrains/JetBrainsMono)** — las letras del menú en alta resolución.
 - **Gracias a** [MrZekrom](https://www.reddit.com/user/MrZekrom/), por las pruebas en el X7, y a **Gamma**, por las sugerencias de parches.

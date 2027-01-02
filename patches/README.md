@@ -33,6 +33,15 @@ Copy only the ones you want to `.n64/patches`. / Copie só as que quiser para `.
 | **Centre Court Tennis** (Europe) | [`DCCF2134.ips`](Centre%20Court%20Tennis%20%28Europe%29%20-%20optional/DCCF2134.ips) | For playing the European version on an NTSC console · Para jogar a versão europeia num console NTSC · Para jugar la versión europea en una consola NTSC | All · Todos | Hotblack / Dextrose (1998) | 1 |
 | **Rakuga Kids** (Europe) | [`67D21868.xdelta`](Rakuga%20Kids%20%28Europe%29%20-%20optional/67D21868.xdelta) | For playing the European version on an NTSC console · Para jogar a versão europeia num console NTSC · Para jugar la versión europea en una consola NTSC | All · Todos | Hotblack / Dextrose (1998), Micro-64 | 1 |
 
+## Built into the menu, no file needed / Já vem no menu, sem arquivo / Ya viene en el menú, sin archivo
+
+- 🇬🇧 **WWF No Mercy:** the experimental patch for the black screen is inside the menu and is applied by itself on the EverDrive 64 V1 to V3 and the ED64 Plus.
+- 🇬🇧 **Pokémon Snap, Pokémon Stadium 1 and 2, Pokémon Puzzle League, Majora's Mask, Paper Mario** and other games with FlashRAM saves: there is no patch file. The menu already picks the right save type. If saving fails on the V1 to V3 or the ED64 Plus, turn on *Game options → FlashRAM as SRAM*.
+- 🇧🇷 **WWF No Mercy:** a correção experimental para a tela preta já vem no menu e entra sozinha no EverDrive 64 V1 a V3 e no ED64 Plus.
+- 🇧🇷 **Pokémon Snap, Pokémon Stadium 1 e 2, Pokémon Puzzle League, Majora's Mask, Paper Mario** e outros jogos com save FlashRAM: não há arquivo de patch. O menu já escolhe o tipo de save certo. Se o save falhar no V1 a V3 ou no ED64 Plus, ligue *Opções do jogo → FlashRAM como SRAM*.
+- 🇪🇸 **WWF No Mercy:** el parche experimental para la pantalla negra ya viene en el menú y se aplica solo en el EverDrive 64 V1 a V3 y en el ED64 Plus.
+- 🇪🇸 **Pokémon Snap, Pokémon Stadium 1 y 2, Pokémon Puzzle League, Majora's Mask, Paper Mario** y otros juegos con partida FlashRAM: no hay archivo de parche. El menú ya elige el tipo de partida correcto. Si la partida falla en el V1 a V3 o en el ED64 Plus, enciende *Opciones del juego → FlashRAM como SRAM*.
+
 ## By hand / À mão / A mano
 
 The file name is the game's ID: the checksum (CRC HI) in its header. **Do not rename it**, or the menu will not find it. / O nome do arquivo é o ID do jogo, a soma (CRC HI) do cabeçalho. **Não mude o nome**, ou o menu não o acha. / El nombre del archivo es el ID del juego, la suma (CRC HI) de su cabecera. **No lo cambies**, o el menú no lo encuentra.

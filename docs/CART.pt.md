@@ -47,6 +47,32 @@ Só quer esse arquivo? Está em [`boot/menus/`](../boot/menus), numa pasta por c
 
 ---
 
+## 🧪 DreamDrive64 (beta)
+
+Nele o menu vai **dentro do firmware da placa**. O `n64drive.z64` não é usado, e os passos 2 e 3 não valem.
+
+> ⚠️ **Este firmware ainda não rodou num DreamDrive64 de verdade.** Se der errado, o cartucho pode não ligar até você gravar o firmware original de volta pelo USB. Guarde o original antes.
+
+1. Baixe o arquivo da região do seu console, em [`firmware/dreamdrive64/`](../firmware/dreamdrive64): **NTSC** (Américas e Japão) ou **PAL** (Europa e Austrália). Com o errado, o console não abre nada.
+2. Com o cartucho **fora do console**, segure o botão **Boot** da placa e ligue o cabo USB no computador. Aparece uma unidade chamada `RPI-RP2`.
+3. Guarde o firmware original com o [picotool](https://github.com/raspberrypi/picotool): `picotool save -a original.uf2`. Depois, repita o passo 2. Se preferir, use o que os autores da placa publicam em [Releases](https://github.com/khill25/Dreamdrive64/releases).
+4. Copie o `.uf2` do N64DRIVE para a unidade `RPI-RP2`. Quando termina, ela some sozinha.
+5. Tire o cabo, ponha o cartão SD e ligue o console.
+
+**Para voltar ao firmware original:** repita os passos 2 e 4 com o arquivo original.
+
+| Deve funcionar | Ainda não funciona |
+|---|---|
+| Jogos `.z64`, `.v64` e `.n64` | Correções (patches) e trapaças |
+| Saves de EEPROM | Saves de FlashRAM e de SRAM 128K |
+| Capas, opções, favoritos, recentes e estatísticas | Menu dentro do jogo, relógio e voltar ao menu pelo RESET |
+
+> ⚠️ **Não confie ainda nos saves de SRAM de 32K.** Eles são gravados, mas num simulador da placa a SRAM falhou na velocidade normal dos jogos. Copie os seus saves antes.
+
+Os saves do firmware original também servem: copie `ddr_firmware/n64/eeprom/Jogo.z64.eep` para `.n64/saves/Jogo.eep`.
+
+---
+
 > 🎮 **Pôs jogos novos no cartão pelo computador?** No console, escolha *Opções → EverDrive → Ler o cartão de novo*. O menu guarda a lista de jogos e abre com ela. Prefere que ele leia sempre? Mude *Ler ao ligar* para **Sim**.
 
 ---
@@ -60,6 +86,7 @@ Só quer esse arquivo? Está em [`boot/menus/`](../boot/menus), numa pasta por c
 | **SummerCart64** | Sozinho, cerca de 1 segundo depois de o jogo salvar. |
 | **EverDrive 64 PRO** | A própria placa guarda. |
 | **64drive** | A própria placa guarda. Precisa do firmware 2.05, e o cabo USB tem de ficar fora: com ele ligado ao computador, a placa não guarda o save. |
+| **DreamDrive64** | EEPROM: sozinho, 1 segundo depois de o jogo salvar, mas nunca nos primeiros 30 segundos. Se salvar no começo do jogo, **deixe o console ligado por pelo menos 40 segundos**. SRAM: não confie ainda. |
 
 - Os saves ficam em `.n64/saves/`, com a versão anterior guardada ao lado.
 - No menu, "SAVE GUARDADO" confirma que deu certo.
